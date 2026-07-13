@@ -1,0 +1,18 @@
+# hidden files/dirs (project convention: anything dot-prefixed stays local)
+.*
+!.gitignore
+!.gitattributes
+
+# python
+__pycache__/
+*.pyc
+*.egg-info/
+venv/
+
+# large regenerable outputs (see docs/REPRODUCE.md — deterministic, byte-identical)
+# (data/samples/bundles/ and data/l3/ are committed sample copies, not regenerable scratch —
+#  intentionally NOT matched here; only outputs/ (pipeline scratch/smoke output) is ignored)
+outputs/
+
+# OS noise
+Thumbs.db

@@ -1,0 +1,53 @@
+{
+  "x-api-tran-id": "P1000-은행-004-P1000-BANK-HOUSING",
+  "rsp_code": "00000",
+  "rsp_msg": "SUCCESS",
+  "next_page": null,
+  "trans_cnt": 4,
+  "trans_list": [
+    {
+      "trans_dtime": "20260425201644",
+      "trans_no": "BP100000004",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 40000.0,
+      "balance_amt": 883144.663,
+      "paid_in_cnt": null,
+      "trans_memo": "부산은행 청년 우대형 주택청약종합저축"
+    },
+    {
+      "trans_dtime": "20260325103803",
+      "trans_no": "BP100000003",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 40000.0,
+      "balance_amt": 843144.663,
+      "paid_in_cnt": null,
+      "trans_memo": "부산은행 청년 우대형 주택청약종합저축"
+    },
+    {
+      "trans_dtime": "20260225084323",
+      "trans_no": "BP100000002",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 40000.0,
+      "balance_amt": 803144.663,
+      "paid_in_cnt": null,
+      "trans_memo": "부산은행 청년 우대형 주택청약종합저축"
+    },
+    {
+      "trans_dtime": "20260125163203",
+      "trans_no": "BP100000001",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 40000.0,
+      "balance_amt": 763144.663,
+      "paid_in_cnt": null,
+      "trans_memo": "부산은행 청년 우대형 주택청약종합저축"
+    }
+  ]
+}

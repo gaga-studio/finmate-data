@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "k_gate": 10,
+  "total_rows": 2000,
+  "locked_rows": 168,
+  "violation_count": 0,
+  "leak_count": 0,
+  "detail": "k<10인데 unlocked=0건, locked인데 값 노출=0건, 총 2000행 중 locked=168행",
+  "violations": []
+}

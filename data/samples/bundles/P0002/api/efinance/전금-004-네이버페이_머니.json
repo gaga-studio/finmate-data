@@ -1,0 +1,74 @@
+{
+  "x-api-tran-id": "P0002-전금-004-P0002-WALLET-NAVER",
+  "rsp_code": "00000",
+  "rsp_msg": "SUCCESS",
+  "next_page": null,
+  "trans_cnt": 5,
+  "trans_list": [
+    {
+      "trans_type": "04",
+      "trans_num": "EP0002네00015",
+      "trans_dtime": "20260629105931",
+      "trans_no": "WP000200004",
+      "currency_code": "KRW",
+      "trans_amt": -117200.0,
+      "trans_org_code": "06000002",
+      "trans_memo": "머니 결제",
+      "merchant_name": "망원동미술학원",
+      "trans_title": "학원/강의 결제",
+      "trans_category": "교육/학습"
+    },
+    {
+      "trans_type": "04",
+      "trans_num": "EP0002네00016",
+      "trans_dtime": "20260625231609",
+      "trans_no": "WP000200005",
+      "currency_code": "KRW",
+      "trans_amt": -22600.0,
+      "trans_org_code": "06000002",
+      "trans_memo": "머니 결제",
+      "merchant_name": "CU 연남동점",
+      "trans_title": "편의점 결제",
+      "trans_category": "생활"
+    },
+    {
+      "trans_type": "04",
+      "trans_num": "EP0002네00006",
+      "trans_dtime": "20260224135353",
+      "trans_no": "WP000200003",
+      "currency_code": "KRW",
+      "trans_amt": -5500.0,
+      "trans_org_code": "06000002",
+      "trans_memo": "머니 결제",
+      "merchant_name": "상수동청국장",
+      "trans_title": "한식 결제",
+      "trans_category": "식비"
+    },
+    {
+      "trans_type": "04",
+      "trans_num": "EP0002네00002",
+      "trans_dtime": "20260124191116",
+      "trans_no": "WP000200002",
+      "currency_code": "KRW",
+      "trans_amt": -10200.0,
+      "trans_org_code": "06000002",
+      "trans_memo": "머니 결제",
+      "merchant_name": "마포구장애인콜택시",
+      "trans_title": "택시 결제",
+      "trans_category": "교통"
+    },
+    {
+      "trans_type": "04",
+      "trans_num": "EP0002네00001",
+      "trans_dtime": "20260118151301",
+      "trans_no": "WP000200001",
+      "currency_code": "KRW",
+      "trans_amt": -35600.0,
+      "trans_org_code": "06000002",
+      "trans_memo": "머니 결제",
+      "merchant_name": "영풍문고",
+      "trans_title": "도서 결제",
+      "trans_category": "문화/여가"
+    }
+  ]
+}

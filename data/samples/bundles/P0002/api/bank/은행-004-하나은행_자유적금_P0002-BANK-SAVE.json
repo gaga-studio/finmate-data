@@ -1,0 +1,141 @@
+{
+  "x-api-tran-id": "P0002-은행-004-P0002-BANK-SAVE",
+  "rsp_code": "00000",
+  "rsp_msg": "SUCCESS",
+  "next_page": null,
+  "trans_cnt": 12,
+  "trans_list": [
+    {
+      "trans_dtime": "20260628170233",
+      "trans_no": "BP000200012",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 40000.0,
+      "balance_amt": 1390203.458,
+      "paid_in_cnt": null,
+      "trans_memo": "비상금 이체"
+    },
+    {
+      "trans_dtime": "20260620080502",
+      "trans_no": "BP000200011",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 60000.0,
+      "balance_amt": 1350203.458,
+      "paid_in_cnt": null,
+      "trans_memo": "하나은행 자유적금"
+    },
+    {
+      "trans_dtime": "20260528112115",
+      "trans_no": "BP000200010",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 40000.0,
+      "balance_amt": 1290203.458,
+      "paid_in_cnt": null,
+      "trans_memo": "비상금 이체"
+    },
+    {
+      "trans_dtime": "20260520164937",
+      "trans_no": "BP000200009",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 60000.0,
+      "balance_amt": 1250203.458,
+      "paid_in_cnt": null,
+      "trans_memo": "하나은행 자유적금"
+    },
+    {
+      "trans_dtime": "20260428200906",
+      "trans_no": "BP000200008",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 40000.0,
+      "balance_amt": 1190203.458,
+      "paid_in_cnt": null,
+      "trans_memo": "비상금 이체"
+    },
+    {
+      "trans_dtime": "20260420200418",
+      "trans_no": "BP000200007",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 60000.0,
+      "balance_amt": 1150203.458,
+      "paid_in_cnt": null,
+      "trans_memo": "하나은행 자유적금"
+    },
+    {
+      "trans_dtime": "20260328090539",
+      "trans_no": "BP000200006",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 40000.0,
+      "balance_amt": 1090203.458,
+      "paid_in_cnt": null,
+      "trans_memo": "비상금 이체"
+    },
+    {
+      "trans_dtime": "20260320081123",
+      "trans_no": "BP000200005",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 60000.0,
+      "balance_amt": 1050203.458,
+      "paid_in_cnt": null,
+      "trans_memo": "하나은행 자유적금"
+    },
+    {
+      "trans_dtime": "20260228163601",
+      "trans_no": "BP000200004",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 40000.0,
+      "balance_amt": 990203.458,
+      "paid_in_cnt": null,
+      "trans_memo": "비상금 이체"
+    },
+    {
+      "trans_dtime": "20260220144107",
+      "trans_no": "BP000200003",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 60000.0,
+      "balance_amt": 950203.458,
+      "paid_in_cnt": null,
+      "trans_memo": "하나은행 자유적금"
+    },
+    {
+      "trans_dtime": "20260128151836",
+      "trans_no": "BP000200002",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 40000.0,
+      "balance_amt": 890203.458,
+      "paid_in_cnt": null,
+      "trans_memo": "비상금 이체"
+    },
+    {
+      "trans_dtime": "20260120123835",
+      "trans_no": "BP000200001",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 60000.0,
+      "balance_amt": 850203.458,
+      "paid_in_cnt": null,
+      "trans_memo": "하나은행 자유적금"
+    }
+  ]
+}

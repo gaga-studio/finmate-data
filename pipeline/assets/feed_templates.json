@@ -1,0 +1,238 @@
+{
+  "_meta": {
+    "generated_by": "Sonnet agent (S2 session, PLAN-0 T1/T2 executor)",
+    "generated_at": "2026-07-02",
+    "purpose": "financial-sns-mydata-202607(v2) 텍스트 자산 - 피드 템플릿. v1(202606) 결함(feed.title 고유값 3개, body 고유 59%) 해소 목적. T4가 post_type별로 title 1개 + body_template 1개를 샘플링하고 슬롯을 실값으로 치환해 social_feed.csv 행을 생성.",
+    "v1_defect_evidence": "generate_financial_sns_dataset.py 1224~1228행 post_templates 리스트가 saving_milestone/investment_trade/spend_pattern 3종에 각각 고정 title 1개만 하드코딩 (work/docs/v1-baseline.md §4 참조)",
+    "compat_note": "import-synthetic-mydata.py의 feed_kind()는 post_type에 'saving'/'investment'/'spend' 부분 문자열이 있는지로만 SAVING/INVESTMENT/SPENDING을 판정하고 나머지는 MISSION으로 떨어진다. 이 파일의 post_type 이름은 그 규칙에 맞춰 의도적으로 작명했다 — feed_kind_expected 필드로 기대값을 명시해 T4가 검증할 수 있게 함.",
+    "friend_ref_note": "{friend_ref} 슬롯은 실제 표시명이 아니라 리터럴 '가상청년 P###' 문자열로 치환해야 import 시 SYNTHETIC_LABEL_RE가 인식해 표시명으로 자동 치환한다(v2-compat-checklist.md §6-2).",
+    "archetype_basis": "personas.jsonl 실측 archetype 10종 + '전체'(무조건 사용 가능)",
+    "schema": {
+      "post_type": "social_feed.csv의 post_type 값으로 그대로 사용 가능",
+      "feed_kind_expected": "import 스크립트 feed_kind()가 매핑할 것으로 기대되는 값(SAVING/INVESTMENT/SPENDING/MISSION), 검증용 참고 필드",
+      "event_category": "이벤트 유형의 한글 설명(절약 인증/미션 달성/목표 달성률/소비 후회 등)",
+      "archetypes": "이 이벤트가 자연스러운 archetype 목록, '전체'면 무조건 사용 가능",
+      "titles": "고유 title 후보 목록(슬롯 없는 리터럴 문자열)",
+      "body_templates": "변수 슬롯 {amount}/{category}/{goal}/{rate}/{month}/{days}/{count}/{progress}/{mission_name}/{friend_ref} 포함 패턴"
+    },
+    "unique_title_count": 33,
+    "unique_body_template_count": 38,
+    "variable_slots": [
+      "amount",
+      "category",
+      "count",
+      "days",
+      "friend_ref",
+      "goal",
+      "mission_name",
+      "month",
+      "progress",
+      "rate"
+    ],
+    "post_type_count": 10
+  },
+  "post_types": [
+    {
+      "post_type": "saving_milestone",
+      "feed_kind_expected": "SAVING",
+      "event_category": "저축률 달성",
+      "archetypes": [
+        "절약·저축형",
+        "청약·내집마련형",
+        "전체"
+      ],
+      "titles": [
+        "이번 달 저축률 신기록",
+        "저축 목표 초과 달성",
+        "목표 저축액 채웠어요",
+        "저축 습관 30일째"
+      ],
+      "body_templates": [
+        "{month}월 수입 대비 저축률 {rate}% 달성",
+        "목표 저축액 {amount}원 중 {progress}% 채웠어요",
+        "저축 자동이체 {days}일 연속 성공",
+        "{goal}을 위한 저축, 이번 달만 {amount}원 모았어요"
+      ]
+    },
+    {
+      "post_type": "saving_challenge_streak",
+      "feed_kind_expected": "SAVING",
+      "event_category": "절약 인증",
+      "archetypes": [
+        "절약·저축형",
+        "학생/알바",
+        "전체"
+      ],
+      "titles": [
+        "무지출 챌린지 성공",
+        "일주일 무지출 인증",
+        "절약 습관 인증합니다",
+        "커피값 아껴서 저축"
+      ],
+      "body_templates": [
+        "{days}일 무지출 챌린지 성공! 아낀 돈 {amount}원은 비상금으로",
+        "{category} 지출을 {rate}% 줄였어요",
+        "이번 주 {category} 예산 {amount}원 이내로 마감",
+        "{category} 대신 집밥으로 {amount}원 절약"
+      ]
+    },
+    {
+      "post_type": "investment_trade_update",
+      "feed_kind_expected": "INVESTMENT",
+      "event_category": "투자 매매",
+      "archetypes": [
+        "투자적극형",
+        "고소득 FIRE형",
+        "전체"
+      ],
+      "titles": [
+        "포트폴리오 업데이트",
+        "이번 달 첫 매수",
+        "분할매수 진행 중",
+        "리밸런싱 완료"
+      ],
+      "body_templates": [
+        "{month}월 투자 매수 {amount}원, 보유 종목 {count}개",
+        "{category} 비중을 {rate}%로 조정했어요",
+        "장기투자 목표로 {amount}원 추가 매수",
+        "{goal}을 위해 이번 달도 꾸준히 적립식 매수"
+      ]
+    },
+    {
+      "post_type": "investment_milestone_return",
+      "feed_kind_expected": "INVESTMENT",
+      "event_category": "투자 성과",
+      "archetypes": [
+        "투자적극형",
+        "고소득 FIRE형"
+      ],
+      "titles": [
+        "투자 수익률 인증",
+        "목표 수익률 달성",
+        "첫 배당금 받았어요"
+      ],
+      "body_templates": [
+        "누적 수익률 {rate}% 달성했어요",
+        "배당금 {amount}원 입금 확인",
+        "포트폴리오 평가액이 {amount}원을 넘었어요",
+        "{goal} 목표 수익률에 {progress}% 근접"
+      ]
+    },
+    {
+      "post_type": "spend_pattern_review",
+      "feed_kind_expected": "SPENDING",
+      "event_category": "소비 회고",
+      "archetypes": [
+        "전체"
+      ],
+      "titles": [
+        "소비 카테고리 회고",
+        "이번 달 소비 패턴 분석",
+        "지출 리포트 확인"
+      ],
+      "body_templates": [
+        "가장 큰 소비 카테고리는 {category}",
+        "{category} 지출이 지난달보다 {rate}% 늘었어요",
+        "이번 달 총 지출 {amount}원 기록",
+        "{category} 소비가 전체 지출의 {progress}% 차지"
+      ]
+    },
+    {
+      "post_type": "spend_regret_moment",
+      "feed_kind_expected": "SPENDING",
+      "event_category": "소비 후회",
+      "archetypes": [
+        "소비·구독형",
+        "전체"
+      ],
+      "titles": [
+        "오늘 소비 후회 중",
+        "충동구매 반성",
+        "이건 좀 과했다"
+      ],
+      "body_templates": [
+        "{category}에서 {amount}원 충동구매... 반성합니다",
+        "{goal} 모으다가 {category}로 샜어요",
+        "이달 {category} 예산 초과 {rate}%",
+        "홧김에 {category}에 {amount}원... 다음 달엔 참아야지"
+      ]
+    },
+    {
+      "post_type": "mission_complete_daily",
+      "feed_kind_expected": "MISSION",
+      "event_category": "미션 달성",
+      "archetypes": [
+        "전체"
+      ],
+      "titles": [
+        "오늘의 미션 완료",
+        "미션 3일 연속 성공",
+        "챌린지 배지 획득"
+      ],
+      "body_templates": [
+        "'{mission_name}' 미션을 완료했어요",
+        "미션 성공으로 포인트 {amount}P 획득",
+        "{days}일 연속 미션 성공 중",
+        "{category} 절약 미션 클리어"
+      ]
+    },
+    {
+      "post_type": "goal_progress_checkin",
+      "feed_kind_expected": "MISSION",
+      "event_category": "목표 달성률",
+      "archetypes": [
+        "청약·내집마련형",
+        "사회초년생",
+        "전체"
+      ],
+      "titles": [
+        "목표 달성률 공개",
+        "목표까지 얼마 안 남았어요",
+        "이번 달 목표 체크인"
+      ],
+      "body_templates": [
+        "{goal} 목표 대비 {rate}% 달성",
+        "{goal}까지 {amount}원 남았어요",
+        "목표 달성일이 {days}일 앞으로",
+        "{goal} 목표 진행률 {progress}%"
+      ]
+    },
+    {
+      "post_type": "subscription_cleanup",
+      "feed_kind_expected": "MISSION",
+      "event_category": "구독 정리",
+      "archetypes": [
+        "소비·구독형",
+        "절약·저축형"
+      ],
+      "titles": [
+        "구독 서비스 정리했어요",
+        "안 쓰는 구독 해지 완료",
+        "고정비 다이어트 성공"
+      ],
+      "body_templates": [
+        "안 쓰는 {category} 구독을 해지해서 월 {amount}원 절약",
+        "고정비를 {rate}% 줄였어요",
+        "구독 {count}개 정리하고 한숨 돌렸어요"
+      ]
+    },
+    {
+      "post_type": "friend_cheer_social",
+      "feed_kind_expected": "MISSION",
+      "event_category": "친구 응원",
+      "archetypes": [
+        "전체"
+      ],
+      "titles": [
+        "친구의 저축 인증에 응원",
+        "우리 팀 저축왕은 누구",
+        "친구 목표 달성 축하해요"
+      ],
+      "body_templates": [
+        "{friend_ref}님의 저축 인증에 응원 보냅니다",
+        "{friend_ref}님과 이번 달 저축왕 경쟁 중",
+        "{friend_ref}님 목표 달성 축하해요, 저도 힘내야겠어요"
+      ]
+    }
+  ]
+}

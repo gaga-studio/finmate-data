@@ -1,0 +1,108 @@
+{
+  "x-api-tran-id": "P1000-은행-004-P1000-BANK-SAVE",
+  "rsp_code": "00000",
+  "rsp_msg": "SUCCESS",
+  "next_page": null,
+  "trans_cnt": 9,
+  "trans_list": [
+    {
+      "trans_dtime": "20260528091321",
+      "trans_no": "BP100000009",
+      "trans_type": "02",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": -4783725.25586322,
+      "balance_amt": 0.0,
+      "paid_in_cnt": null,
+      "trans_memo": "대구은행 DGB청년도약계좌 중도해지"
+    },
+    {
+      "trans_dtime": "20260428185639",
+      "trans_no": "BP100000007",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 490000.0,
+      "balance_amt": 4783725.256,
+      "paid_in_cnt": null,
+      "trans_memo": "대구은행 DGB청년도약계좌"
+    },
+    {
+      "trans_dtime": "20260428164753",
+      "trans_no": "BP100000008",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 220000.0,
+      "balance_amt": 4293725.256,
+      "paid_in_cnt": null,
+      "trans_memo": "비상금 이체"
+    },
+    {
+      "trans_dtime": "20260328170148",
+      "trans_no": "BP100000006",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 220000.0,
+      "balance_amt": 4073725.256,
+      "paid_in_cnt": null,
+      "trans_memo": "비상금 이체"
+    },
+    {
+      "trans_dtime": "20260328135539",
+      "trans_no": "BP100000005",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 490000.0,
+      "balance_amt": 3853725.256,
+      "paid_in_cnt": null,
+      "trans_memo": "대구은행 DGB청년도약계좌"
+    },
+    {
+      "trans_dtime": "20260228151204",
+      "trans_no": "BP100000003",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 490000.0,
+      "balance_amt": 3363725.256,
+      "paid_in_cnt": null,
+      "trans_memo": "대구은행 DGB청년도약계좌"
+    },
+    {
+      "trans_dtime": "20260228141110",
+      "trans_no": "BP100000004",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 220000.0,
+      "balance_amt": 2873725.256,
+      "paid_in_cnt": null,
+      "trans_memo": "비상금 이체"
+    },
+    {
+      "trans_dtime": "20260128114803",
+      "trans_no": "BP100000002",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 220000.0,
+      "balance_amt": 2653725.256,
+      "paid_in_cnt": null,
+      "trans_memo": "비상금 이체"
+    },
+    {
+      "trans_dtime": "20260128091714",
+      "trans_no": "BP100000001",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 490000.0,
+      "balance_amt": 2433725.256,
+      "paid_in_cnt": null,
+      "trans_memo": "대구은행 DGB청년도약계좌"
+    }
+  ]
+}

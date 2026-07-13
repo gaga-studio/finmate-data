@@ -1,0 +1,41 @@
+{
+  "x-api-tran-id": "P1000-은행-001",
+  "rsp_code": "00000",
+  "rsp_msg": "SUCCESS",
+  "search_timestamp": "20260713235900",
+  "reg_date": "20260101",
+  "next_page": null,
+  "account_cnt": 3,
+  "account_list": [
+    {
+      "account_num": "P1000-BANK-MAIN",
+      "is_consent": true,
+      "seqno": null,
+      "is_foreign_deposit": false,
+      "prod_name": "카카오뱅크 입출금통장",
+      "is_minus": false,
+      "account_type": "01",
+      "account_status": "01"
+    },
+    {
+      "account_num": "P1000-BANK-SAVE",
+      "is_consent": true,
+      "seqno": null,
+      "is_foreign_deposit": false,
+      "prod_name": "대구은행 DGB청년도약계좌",
+      "is_minus": false,
+      "account_type": "02",
+      "account_status": "01"
+    },
+    {
+      "account_num": "P1000-BANK-HOUSING",
+      "is_consent": true,
+      "seqno": null,
+      "is_foreign_deposit": false,
+      "prod_name": "부산은행 청년 우대형 주택청약종합저축",
+      "is_minus": false,
+      "account_type": "02",
+      "account_status": "01"
+    }
+  ]
+}

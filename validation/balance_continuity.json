@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "scope": "은행-004(main/savings/housing) — invest는 제외(LIMITATIONS.md 참고)",
+  "checked_account_files": 5438,
+  "checked_transactions": 318865,
+  "max_abs_reconciliation_diff": 0.001,
+  "error_count": 0,
+  "errors": []
+}

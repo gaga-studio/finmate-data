@@ -1,0 +1,74 @@
+{
+  "x-api-tran-id": "P0002-전금-004-P0002-WALLET-KAKAO",
+  "rsp_code": "00000",
+  "rsp_msg": "SUCCESS",
+  "next_page": null,
+  "trans_cnt": 5,
+  "trans_list": [
+    {
+      "trans_type": "04",
+      "trans_num": "EP0002카00028",
+      "trans_dtime": "20260707081853",
+      "trans_no": "WP000200004",
+      "currency_code": "KRW",
+      "trans_amt": -2400.0,
+      "trans_org_code": "06000001",
+      "trans_memo": "머니 결제",
+      "merchant_name": "홍대 마을버스",
+      "trans_title": "대중교통 결제",
+      "trans_category": "교통"
+    },
+    {
+      "trans_type": "04",
+      "trans_num": "EP0002카00029",
+      "trans_dtime": "20260703223407",
+      "trans_no": "WP000200005",
+      "currency_code": "KRW",
+      "trans_amt": -3100.0,
+      "trans_org_code": "06000001",
+      "trans_memo": "머니 결제",
+      "merchant_name": "공덕동 마을버스",
+      "trans_title": "대중교통 결제",
+      "trans_category": "교통"
+    },
+    {
+      "trans_type": "04",
+      "trans_num": "EP0002카00017",
+      "trans_dtime": "20260420183119",
+      "trans_no": "WP000200003",
+      "currency_code": "KRW",
+      "trans_amt": -14400.0,
+      "trans_org_code": "06000001",
+      "trans_memo": "머니 결제",
+      "merchant_name": "공덕동북카페",
+      "trans_title": "도서 결제",
+      "trans_category": "문화/여가"
+    },
+    {
+      "trans_type": "04",
+      "trans_num": "EP0002카00011",
+      "trans_dtime": "20260214130342",
+      "trans_no": "WP000200002",
+      "currency_code": "KRW",
+      "trans_amt": -4100.0,
+      "trans_org_code": "06000001",
+      "trans_memo": "머니 결제",
+      "merchant_name": "GS25 상수동점",
+      "trans_title": "편의점 결제",
+      "trans_category": "생활"
+    },
+    {
+      "trans_type": "04",
+      "trans_num": "EP0002카00001",
+      "trans_dtime": "20260118101820",
+      "trans_no": "WP000200001",
+      "currency_code": "KRW",
+      "trans_amt": -43200.0,
+      "trans_org_code": "06000001",
+      "trans_memo": "머니 결제",
+      "merchant_name": "도화동북카페",
+      "trans_title": "도서 결제",
+      "trans_category": "문화/여가"
+    }
+  ]
+}

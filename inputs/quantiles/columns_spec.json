@@ -1,0 +1,705 @@
+{
+  "_purpose": "03_승인매출/05_잔액정보 두 테이블에 대해 분위수를 산출할 (table, column) 97쌍의 스키마와 05_잔액정보 결측(센티널) 처리 규칙을 정의한다. 02_extract_quantiles.py가 이 파일을 읽어 동일한 컬럼 집합·단위·계열(family) 태깅으로 코호트별 분위수를 재산출한다.",
+  "columns": [
+    {
+      "table": "03_승인매출",
+      "column": "이용금액_신용_B0M",
+      "unit": "원",
+      "family": "전체이용",
+      "v1_category_map": "참조(카드 전체 지출 총량)"
+    },
+    {
+      "table": "03_승인매출",
+      "column": "이용금액_쇼핑",
+      "unit": "원",
+      "family": "업종대분류",
+      "v1_category_map": "참조(온라인쇼핑/패션쇼핑 상위 카테고리)"
+    },
+    {
+      "table": "03_승인매출",
+      "column": "이용금액_요식",
+      "unit": "원",
+      "family": "업종대분류",
+      "v1_category_map": "근사(식비 전체, 배달/한식 세분 불가)"
+    },
+    {
+      "table": "03_승인매출",
+      "column": "이용금액_교통",
+      "unit": "원",
+      "family": "업종대분류",
+      "v1_category_map": "참조(교통 상위 카테고리)"
+    },
+    {
+      "table": "03_승인매출",
+      "column": "이용금액_의료",
+      "unit": "원",
+      "family": "업종대분류",
+      "v1_category_map": "근사(의료/건강-약국)"
+    },
+    {
+      "table": "03_승인매출",
+      "column": "이용금액_납부",
+      "unit": "원",
+      "family": "업종대분류",
+      "v1_category_map": "참조(생활/주거/금융 상위 카테고리)"
+    },
+    {
+      "table": "03_승인매출",
+      "column": "이용금액_여유생활",
+      "unit": "원",
+      "family": "업종대분류",
+      "v1_category_map": "참조(문화/여가, 여행/숙박 상위 카테고리)"
+    },
+    {
+      "table": "03_승인매출",
+      "column": "이용금액_사교활동",
+      "unit": "원",
+      "family": "업종대분류",
+      "v1_category_map": "불가(세분류 없음, 참고용)"
+    },
+    {
+      "table": "03_승인매출",
+      "column": "이용금액_일상생활",
+      "unit": "원",
+      "family": "업종대분류",
+      "v1_category_map": "불가(세분류 없음, 참고용)"
+    },
+    {
+      "table": "03_승인매출",
+      "column": "이용금액_해외",
+      "unit": "원",
+      "family": "업종대분류",
+      "v1_category_map": "불가(v1에 해외 전용 카테고리 없음, 참고용)"
+    },
+    {
+      "table": "03_승인매출",
+      "column": "쇼핑_온라인_이용금액",
+      "unit": "원",
+      "family": "쇼핑세분",
+      "v1_category_map": "직접(온라인쇼핑>인터넷쇼핑)"
+    },
+    {
+      "table": "03_승인매출",
+      "column": "쇼핑_마트_이용금액",
+      "unit": "원",
+      "family": "쇼핑세분",
+      "v1_category_map": "직접(생활>마트)"
+    },
+    {
+      "table": "03_승인매출",
+      "column": "쇼핑_편의점_이용금액",
+      "unit": "원",
+      "family": "쇼핑세분",
+      "v1_category_map": "직접(생활>편의점)"
+    },
+    {
+      "table": "03_승인매출",
+      "column": "교통_택시이용금액",
+      "unit": "원",
+      "family": "교통세분",
+      "v1_category_map": "직접(교통>택시)"
+    },
+    {
+      "table": "03_승인매출",
+      "column": "교통_버스지하철이용금액",
+      "unit": "원",
+      "family": "교통세분",
+      "v1_category_map": "근사(교통>대중교통, 철도 별도)"
+    },
+    {
+      "table": "03_승인매출",
+      "column": "여유_숙박이용금액",
+      "unit": "원",
+      "family": "여유세분",
+      "v1_category_map": "직접(여행/숙박>숙박)"
+    },
+    {
+      "table": "03_승인매출",
+      "column": "여유_공연이용금액",
+      "unit": "원",
+      "family": "여유세분",
+      "v1_category_map": "근사(문화/여가>공연/영화, 영화 포함 불확실)"
+    },
+    {
+      "table": "03_승인매출",
+      "column": "납부_통신비이용금액",
+      "unit": "원",
+      "family": "납부세분",
+      "v1_category_map": "직접(생활>통신)"
+    },
+    {
+      "table": "03_승인매출",
+      "column": "납부_보험료이용금액",
+      "unit": "원",
+      "family": "납부세분",
+      "v1_category_map": "직접(금융>보험)"
+    },
+    {
+      "table": "03_승인매출",
+      "column": "납부_관리비이용금액",
+      "unit": "원",
+      "family": "납부세분",
+      "v1_category_map": "근사(주거>월세/관리비, 월세분 미포함)"
+    },
+    {
+      "table": "03_승인매출",
+      "column": "RP금액_B0M",
+      "unit": "원",
+      "family": "정기결제",
+      "v1_category_map": "근사(생활>서비스구독, RP=자동이체 전반이라 구독전용 아님)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "잔액_B0M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "잔액_일시불_B0M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "잔액_할부_B0M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "잔액_현금서비스_B0M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "잔액_리볼빙일시불이월_B0M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "잔액_리볼빙CA이월_B0M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "잔액_카드론_B0M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "월중평잔_일시불_B0M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "월중평잔_할부_B0M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "월중평잔_CA_B0M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "카드론잔액_최종경과월",
+      "unit": "개월",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "연체잔액_B0M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "연체잔액_일시불_B0M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "연체잔액_할부_B0M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "연체잔액_현금서비스_B0M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "연체잔액_카드론_B0M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "연체잔액_대환론_B0M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "잔액_현금서비스_B1M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "잔액_현금서비스_B2M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "잔액_카드론_B1M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "잔액_카드론_B2M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "잔액_카드론_B3M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "잔액_카드론_B4M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "잔액_카드론_B5M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "잔액_할부_B1M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "잔액_할부_B2M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "잔액_일시불_B1M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "잔액_일시불_B2M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "연체일수_B1M",
+      "unit": "일",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "연체일수_B2M",
+      "unit": "일",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "연체원금_B1M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "연체원금_B2M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "연체일수_최근",
+      "unit": "일",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "연체원금_최근",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "최종연체회차",
+      "unit": "회",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "매각잔액_B1M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "최종연체개월수_R15M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "RV_평균잔액_R12M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "RV_최대잔액_R12M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "RV_평균잔액_R6M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "RV_최대잔액_R6M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "RV_평균잔액_R3M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "RV_최대잔액_R3M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "RV잔액이월횟수_R6M",
+      "unit": "회",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "RV잔액이월횟수_R3M",
+      "unit": "회",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "잔액_할부_유이자_B0M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "잔액_할부_무이자_B0M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "잔액_할부_해외_B0M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "연체잔액_RV일시불_B0M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "연체잔액_CA_B0M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "월중평잔",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "월중평잔_일시불",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "월중평잔_RV일시불",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "월중평잔_할부",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "월중평잔_CA",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "월중평잔_카드론",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "평잔_3M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "평잔_일시불_3M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "평잔_일시불_해외_3M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "평잔_RV일시불_3M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "평잔_RV일시불_해외_3M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "평잔_할부_3M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "평잔_할부_해외_3M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "평잔_CA_3M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "평잔_CA_해외_3M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "평잔_카드론_3M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "평잔_6M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "평잔_일시불_6M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "평잔_일시불_해외_6M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "평잔_RV일시불_6M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "평잔_RV일시불_해외_6M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "평잔_할부_6M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "평잔_할부_해외_6M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "평잔_CA_6M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "평잔_CA_해외_6M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    },
+    {
+      "table": "05_잔액정보",
+      "column": "평잔_카드론_6M",
+      "unit": "원",
+      "family": "잔액/평잔/연체",
+      "v1_category_map": "N/A(잔액계열, v1 카테고리 비대상)"
+    }
+  ],
+  "sentinel_rules": {
+    "sentinel_values_excluded_from_05_stats": [
+      -99999999,
+      -9999
+    ],
+    "table03_sentinel_handling": "03은 프로파일링 결과 sentinel 미발견(이용금액류는 0이 정상적 무지출 값) — sentinel 필터 미적용",
+    "excluded_columns_05": [
+      "연체잔액_CA_해외_B0M",
+      "연체잔액_RV일시불_해외_B0M",
+      "연체잔액_일시불_해외_B0M",
+      "연체잔액_할부_해외_B0M",
+      "연체일자_B0M"
+    ],
+    "excluded_reason": {
+      "연체잔액_CA_해외_B0M": "상수(전량 0, 단일파일 프로파일링 실측)",
+      "연체잔액_RV일시불_해외_B0M": "상수(전량 0)",
+      "연체잔액_일시불_해외_B0M": "상수(전량 0)",
+      "연체잔액_할부_해외_B0M": "상수(전량 0)",
+      "연체일자_B0M": "날짜필드(YYYYMMDD)이며 99.57% 결측, 분위수 대상 아님"
+    }
+  }
+}

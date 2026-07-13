@@ -1,0 +1,141 @@
+{
+  "x-api-tran-id": "P1500-은행-004-P1500-BANK-SAVE",
+  "rsp_code": "00000",
+  "rsp_msg": "SUCCESS",
+  "next_page": null,
+  "trans_cnt": 12,
+  "trans_list": [
+    {
+      "trans_dtime": "20260628083408",
+      "trans_no": "BP150000012",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 80000.0,
+      "balance_amt": 2372768.051,
+      "paid_in_cnt": null,
+      "trans_memo": "비상금 이체"
+    },
+    {
+      "trans_dtime": "20260615173418",
+      "trans_no": "BP150000011",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 180000.0,
+      "balance_amt": 2292768.051,
+      "paid_in_cnt": null,
+      "trans_memo": "수협은행 달려라2030자유적금"
+    },
+    {
+      "trans_dtime": "20260528144706",
+      "trans_no": "BP150000010",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 80000.0,
+      "balance_amt": 2112768.051,
+      "paid_in_cnt": null,
+      "trans_memo": "비상금 이체"
+    },
+    {
+      "trans_dtime": "20260515172321",
+      "trans_no": "BP150000009",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 180000.0,
+      "balance_amt": 2032768.051,
+      "paid_in_cnt": null,
+      "trans_memo": "수협은행 달려라2030자유적금"
+    },
+    {
+      "trans_dtime": "20260428155720",
+      "trans_no": "BP150000008",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 80000.0,
+      "balance_amt": 1852768.051,
+      "paid_in_cnt": null,
+      "trans_memo": "비상금 이체"
+    },
+    {
+      "trans_dtime": "20260415162118",
+      "trans_no": "BP150000007",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 180000.0,
+      "balance_amt": 1772768.051,
+      "paid_in_cnt": null,
+      "trans_memo": "수협은행 달려라2030자유적금"
+    },
+    {
+      "trans_dtime": "20260328135521",
+      "trans_no": "BP150000006",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 80000.0,
+      "balance_amt": 1592768.051,
+      "paid_in_cnt": null,
+      "trans_memo": "비상금 이체"
+    },
+    {
+      "trans_dtime": "20260315094057",
+      "trans_no": "BP150000005",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 180000.0,
+      "balance_amt": 1512768.051,
+      "paid_in_cnt": null,
+      "trans_memo": "수협은행 달려라2030자유적금"
+    },
+    {
+      "trans_dtime": "20260228201309",
+      "trans_no": "BP150000004",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 80000.0,
+      "balance_amt": 1332768.051,
+      "paid_in_cnt": null,
+      "trans_memo": "비상금 이체"
+    },
+    {
+      "trans_dtime": "20260215190921",
+      "trans_no": "BP150000003",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 180000.0,
+      "balance_amt": 1252768.051,
+      "paid_in_cnt": null,
+      "trans_memo": "수협은행 달려라2030자유적금"
+    },
+    {
+      "trans_dtime": "20260128092037",
+      "trans_no": "BP150000002",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 80000.0,
+      "balance_amt": 1072768.051,
+      "paid_in_cnt": null,
+      "trans_memo": "비상금 이체"
+    },
+    {
+      "trans_dtime": "20260115204111",
+      "trans_no": "BP150000001",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 180000.0,
+      "balance_amt": 992768.051,
+      "paid_in_cnt": null,
+      "trans_memo": "수협은행 달려라2030자유적금"
+    }
+  ]
+}

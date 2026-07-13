@@ -1,0 +1,26 @@
+{
+  "x-api-tran-id": "P1000-카드-001",
+  "rsp_code": "00000",
+  "rsp_msg": "SUCCESS",
+  "search_timestamp": "20260713235900",
+  "next_page": null,
+  "card_cnt": 2,
+  "card_list": [
+    {
+      "card_id": "P1000-CARD-01",
+      "card_num": "99167-****-****-8765",
+      "is_consent": true,
+      "card_name": "토스뱅크 체크카드",
+      "card_member": "1",
+      "card_type": "02"
+    },
+    {
+      "card_id": "P1000-CARD-02",
+      "card_num": "96002-****-****-7352",
+      "is_consent": true,
+      "card_name": "프렌즈 체크카드",
+      "card_member": "1",
+      "card_type": "02"
+    }
+  ]
+}

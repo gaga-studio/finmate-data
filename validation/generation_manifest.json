@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-07-13T10:10:17.982778+00:00",
+  "seed": 20260713,
+  "demo_date": "2026-07-13",
+  "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07"
+  ],
+  "persona_count": 2000,
+  "spec_version": "docs/METHODOLOGY.md",
+  "coverage_matrix_version": "docs/DATA_DICTIONARY.md (G1~G25)",
+  "python_version": "3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]",
+  "package_versions": {
+    "pandas": "3.0.3",
+    "numpy": "2.4.6",
+    "scipy": "1.18.0"
+  },
+  "input_files_sha256": {
+    "quantiles/amount_quantiles_by_cohort.parquet": "1340d37a341ac0f41a94d1c3a1024e54d85a4894cfbf3da0e75d1c889167c873",
+    "quantiles/dense_quantiles_by_cohort.parquet": "ec598adb7696e055d67b9d8c0506b81a4112ed391e615d75ea70e7afaab50abd",
+    "quantiles/meta.json": "3aacec1767daa06344ea161f9a061b79c448a9dd9d5844afa1c137ac7d290146",
+    "price_table.csv": "63627473712745c79c0e1e0fd82cbc97b9e59095b7cd463cfcb385767a6a472e",
+    "price_sources.json": "7dacbcd7ad2e1a6e64183d9cac77343778758eb9f4ea788fc8b764681b306202",
+    "bank_products_curated.csv": "9339fb3ab3b004ab71a2148f3ceabd7ff0a21f31fe3ea792b8c9ecc927d16fb1",
+    "templates/goal_templates.json": "5cac8bcf374e3838038008fb769c11aa3547321d515b4fe4cfb8701ed4ad187e",
+    "templates/quest_templates.json": "27957f0ac0de56e7afe02891b0d5353384fccb9462e4a564179c8e14aec4fd0e",
+    "templates/quiz_bank.json": "1b8b30b16db6f6cc1e58ff3cf0933a941355e37d8adce15676fecf80b7dbffb7"
+  },
+  "missing_input_files": [],
+  "script_sha256": {
+    "05_generate.py": "0914cb1707a66e7626166b159db08ecd0b453c29abb219ef41a26e1ba63fb14f",
+    "06_derive_l3.py": "2cf4ec45a75e328b7c6b97d0596d481be323331aaad4315de2a2736cb4eadb5b",
+    "07_validate.py": "cebbc0ed9aa7bd015508fc9f01a38e7ac9d36c9493d938e7b6a9ae716e15f24b"
+  },
+  "invoking_command": "python3 pipeline/05_generate.py && python3 pipeline/06_derive_l3.py && python3 pipeline/07_validate.py",
+  "reproduce_commands": [
+    "cd <repo-root>",
+    "python3 pipeline/05_generate.py                                   # L1+L2 (PERSONA_LIMIT 미설정 시 2,000명)",
+    "python3 pipeline/06_derive_l3.py --persona-limit <생성한 인원수와 일치>  # L3 파생 테이블",
+    "python3 pipeline/07_validate.py --persona-limit <동일>              # 검증 7종"
+  ]
+}

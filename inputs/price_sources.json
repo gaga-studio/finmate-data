@@ -1,0 +1,809 @@
+{
+  "collected_at": "2026-07-13T05:17:51.363991+00:00",
+  "source": "Yahoo Finance (query1.finance.yahoo.com, 비공식 chart API)",
+  "url_pattern": "https://query1.finance.yahoo.com/v8/finance/chart/{ticker}?period1={p1}&period2={p2}&interval={interval}",
+  "period1": 1764547200,
+  "period2": 1785542400,
+  "period1_iso": "2025-12-01",
+  "period2_iso": "2026-08-01",
+  "intervals": [
+    "1mo",
+    "1wk"
+  ],
+  "universe_count": 28,
+  "tickers": {
+    "005930.KS": {
+      "name_kr": "삼성전자",
+      "market": "KR주식",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/005930.KS?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/005930.KS?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 33,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "000660.KS": {
+      "name_kr": "SK하이닉스",
+      "market": "KR주식",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/000660.KS?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/000660.KS?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 33,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "035420.KS": {
+      "name_kr": "NAVER",
+      "market": "KR주식",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/035420.KS?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/035420.KS?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 33,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "035720.KS": {
+      "name_kr": "카카오",
+      "market": "KR주식",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/035720.KS?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/035720.KS?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 33,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "005380.KS": {
+      "name_kr": "현대차",
+      "market": "KR주식",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/005380.KS?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/005380.KS?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 33,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "000270.KS": {
+      "name_kr": "기아",
+      "market": "KR주식",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/000270.KS?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/000270.KS?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 33,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "373220.KS": {
+      "name_kr": "LG에너지솔루션",
+      "market": "KR주식",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/373220.KS?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/373220.KS?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 33,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "068270.KS": {
+      "name_kr": "셀트리온",
+      "market": "KR주식",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/068270.KS?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/068270.KS?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 33,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "012450.KS": {
+      "name_kr": "한화에어로스페이스",
+      "market": "KR주식",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/012450.KS?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/012450.KS?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 33,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "005490.KS": {
+      "name_kr": "POSCO홀딩스",
+      "market": "KR주식",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/005490.KS?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/005490.KS?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 33,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "069500.KS": {
+      "name_kr": "KODEX 200",
+      "market": "KR_ETF",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/069500.KS?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/069500.KS?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 33,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "360750.KS": {
+      "name_kr": "TIGER 미국S&P500",
+      "market": "KR_ETF",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/360750.KS?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/360750.KS?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 33,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "133690.KS": {
+      "name_kr": "TIGER 미국나스닥100",
+      "market": "KR_ETF",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/133690.KS?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/133690.KS?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 33,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "229200.KS": {
+      "name_kr": "KODEX 코스닥150",
+      "market": "KR_ETF",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/229200.KS?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/229200.KS?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 33,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "AAPL": {
+      "name_kr": "애플",
+      "market": "US",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-10"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 32,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-06"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "NVDA": {
+      "name_kr": "엔비디아",
+      "market": "US",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-10"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 32,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-06"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "TSLA": {
+      "name_kr": "테슬라",
+      "market": "US",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-10"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 32,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-06"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "MSFT": {
+      "name_kr": "마이크로소프트",
+      "market": "US",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-10"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 32,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-06"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "GOOGL": {
+      "name_kr": "알파벳(구글)",
+      "market": "US",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-10"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 32,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-06"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "AMZN": {
+      "name_kr": "아마존",
+      "market": "US",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-10"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 32,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-06"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "PLTR": {
+      "name_kr": "팔란티어",
+      "market": "US",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/PLTR?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-10"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/PLTR?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 32,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-06"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "QQQ": {
+      "name_kr": "인베스코 QQQ Trust ETF",
+      "market": "US",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-10"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 32,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-06"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "SPY": {
+      "name_kr": "SPDR S&P500 ETF",
+      "market": "US",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-10"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 32,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-06"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "SCHD": {
+      "name_kr": "슈왑 US 배당주 ETF",
+      "market": "US",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/SCHD?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-10"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/SCHD?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 32,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-06"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "VOO": {
+      "name_kr": "뱅가드 S&P500 ETF",
+      "market": "US",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/VOO?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-10"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/VOO?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 32,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-06"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "BTC-USD": {
+      "name_kr": "비트코인",
+      "market": "CRYPTO",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 33,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "ETH-USD": {
+      "name_kr": "이더리움",
+      "market": "CRYPTO",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/ETH-USD?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/ETH-USD?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 33,
+          "currency": "USD",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    },
+    "KRW=X": {
+      "name_kr": "원/달러 환율",
+      "market": "FX",
+      "intervals": {
+        "1mo": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW=X?period1=1764547200&period2=1785542400&interval=1mo",
+          "error": null,
+          "rows": 8,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        },
+        "1wk": {
+          "success": true,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW=X?period1=1764547200&period2=1785542400&interval=1wk",
+          "error": null,
+          "rows": 33,
+          "currency": "KRW",
+          "date_min": "2025-12-01",
+          "date_max": "2026-07-13"
+        }
+      },
+      "overall_success": true,
+      "fallback_needed": false,
+      "monthly_missing_months": []
+    }
+  },
+  "success_tickers": [
+    "005930.KS",
+    "000660.KS",
+    "035420.KS",
+    "035720.KS",
+    "005380.KS",
+    "000270.KS",
+    "373220.KS",
+    "068270.KS",
+    "012450.KS",
+    "005490.KS",
+    "069500.KS",
+    "360750.KS",
+    "133690.KS",
+    "229200.KS",
+    "AAPL",
+    "NVDA",
+    "TSLA",
+    "MSFT",
+    "GOOGL",
+    "AMZN",
+    "PLTR",
+    "QQQ",
+    "SPY",
+    "SCHD",
+    "VOO",
+    "BTC-USD",
+    "ETH-USD",
+    "KRW=X"
+  ],
+  "fail_tickers": [],
+  "success_count": 28,
+  "fail_count": 0,
+  "validation_warnings": [
+    "WARN: 000660.KS 2026-04-01->2026-05-01 등락률 81.4% (±60% 초과, 데이터 오류 의심)",
+    "WARN: 005380.KS 2025-12-01->2026-01-01 등락률 68.6% (±60% 초과, 데이터 오류 의심)"
+  ]
+}

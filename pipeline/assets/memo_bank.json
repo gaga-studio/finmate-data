@@ -1,0 +1,1589 @@
+{
+  "_meta": {
+    "generated_by": "Sonnet agent (S2 session, PLAN-0 T1/T2 executor)",
+    "generated_at": "2026-07-02",
+    "purpose": "financial-sns-mydata-202607(v2) 텍스트 자산 - 메모 뱅크. v1(202606) 결함(메모 채움률 1.58%) 해소 목적. T4가 이 풀에서 트랜잭션 일부(전체 ledger 기준 20~30%)에만 샘플링해 채우고, 나머지는 v1처럼 공란으로 남겨 현실성을 유지해야 한다(전량 채움 금지).",
+    "category_basis": "financial-sns-mydata-202606 ledger_all.csv 실측 27개 (대분류,소분류) 쌍",
+    "archetype_basis": "financial-sns-mydata-202606 personas.jsonl 실측 archetype 10종 (archetypes 필드에 '전체'가 아닌 특정 아키타입이 명시된 경우, 해당 아키타입 페르소나의 거래에 우선 배정 권장. '전체'는 모든 아키타입에 조건 없이 사용 가능)",
+    "generation_method": "카테고리별 자연어 짧은 메모 문장 직접 저작(외부 LLM API 미사용). 아키타입 서사(예: 취준·지원=면접/합격, 청약·내집마련형=임장/청약, 고소득 FIRE형=포트폴리오/세컨하우스)를 반영해 조건부 태깅.",
+    "global_target_fill_rate": {
+      "min": 0.2,
+      "max": 0.3,
+      "target": 0.25
+    },
+    "fill_rate_note": "카테고리별 fill_rate_hint는 0.10~0.32로 편차가 있다(자동이체성 거래-급여/보험/구독/통신/캐시백-는 낮게, 여행/외식/음료처럼 메모를 남기기 쉬운 거래는 높게). T4는 v1 ledger의 (대분류,소분류)별 실제 거래 행수 분포로 가중평균했을 때 전체 ledger 기준 20~30% 범위에 들어오는지 반드시 재계산/검증할 것 — 이 파일의 unweighted 평균값 (0.193)은 참고용이며 실제 가중평균과 다를 수 있음.",
+    "schema": {
+      "category_l2": "v1 (대분류,소분류) 쌍, '대분류 > 소분류' 형식 (merchant_pool.json과 동일 키 체계)",
+      "fill_rate_hint": "해당 카테고리 거래 중 메모를 채울 것으로 권장하는 비율(0~1)",
+      "memos[].text": "메모 후보 문자열",
+      "memos[].archetypes": "이 메모가 자연스러운 페르소나 archetype 목록. ['전체']이면 무조건 사용 가능"
+    },
+    "category_count": 27,
+    "total_memo_candidates": 238
+  },
+  "categories": {
+    "식비 > 한식": {
+      "fill_rate_hint": 0.3,
+      "memos": [
+        {
+          "text": "회식 2차",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "팀 회식",
+          "archetypes": [
+            "도시 직장인"
+          ]
+        },
+        {
+          "text": "야근 후 저녁",
+          "archetypes": [
+            "도시 직장인"
+          ]
+        },
+        {
+          "text": "부모님 모시고 외식",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "친구랑 오랜만에",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "면접 끝나고 위로 한 끼",
+          "archetypes": [
+            "취준·지원"
+          ]
+        },
+        {
+          "text": "과제 끝내고 밥",
+          "archetypes": [
+            "학생/알바"
+          ]
+        },
+        {
+          "text": "알바 끝나고 야식",
+          "archetypes": [
+            "학생/알바"
+          ]
+        },
+        {
+          "text": "첫 월급 기념 외식",
+          "archetypes": [
+            "사회초년생"
+          ]
+        },
+        {
+          "text": "혼밥",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "동기 환영회",
+          "archetypes": [
+            "사회초년생"
+          ]
+        },
+        {
+          "text": "가족 생신 식사",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "장모임 다녀와서",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "마감 전 든든하게",
+          "archetypes": [
+            "프리랜서"
+          ]
+        },
+        {
+          "text": "클라이언트 미팅 겸 식사",
+          "archetypes": [
+            "프리랜서"
+          ]
+        },
+        {
+          "text": "임장 다녀와서 한 끼",
+          "archetypes": [
+            "청약·내집마련형"
+          ]
+        },
+        {
+          "text": "절약 주간이라 국밥으로",
+          "archetypes": [
+            "절약·저축형"
+          ]
+        },
+        {
+          "text": "배달비 아끼려고 직접 방문",
+          "archetypes": [
+            "절약·저축형"
+          ]
+        },
+        {
+          "text": "동네 단골집",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "스트레스 받아서 맛있는 거",
+          "archetypes": [
+            "소비·구독형"
+          ]
+        }
+      ]
+    },
+    "식비 > 배달": {
+      "fill_rate_hint": 0.28,
+      "memos": [
+        {
+          "text": "야근 배달",
+          "archetypes": [
+            "도시 직장인"
+          ]
+        },
+        {
+          "text": "주말 배달",
+          "archetypes": [
+            "소비·구독형"
+          ]
+        },
+        {
+          "text": "비 와서 배달",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "귀찮아서 배달",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "시험기간 배달",
+          "archetypes": [
+            "학생/알바"
+          ]
+        },
+        {
+          "text": "마감 배달",
+          "archetypes": [
+            "프리랜서"
+          ]
+        },
+        {
+          "text": "혼자 있어서 배달",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "친구 불러서 같이 배달",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "무료배달 쿠폰 써서",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "최소주문 맞추려고 추가주문",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "배달팁 아까워서 포장으로 변경",
+          "archetypes": [
+            "절약·저축형"
+          ]
+        },
+        {
+          "text": "생일이라 배달로 축하",
+          "archetypes": [
+            "사회초년생"
+          ]
+        },
+        {
+          "text": "면접 준비하다가",
+          "archetypes": [
+            "취준·지원"
+          ]
+        },
+        {
+          "text": "재택근무 점심",
+          "archetypes": [
+            "프리랜서"
+          ]
+        }
+      ]
+    },
+    "카페/간식 > 커피/음료": {
+      "fill_rate_hint": 0.25,
+      "memos": [
+        {
+          "text": "카공",
+          "archetypes": [
+            "학생/알바"
+          ]
+        },
+        {
+          "text": "스터디 카페",
+          "archetypes": [
+            "취준·지원"
+          ]
+        },
+        {
+          "text": "작업하러",
+          "archetypes": [
+            "프리랜서"
+          ]
+        },
+        {
+          "text": "미팅 전 커피",
+          "archetypes": [
+            "도시 직장인"
+          ]
+        },
+        {
+          "text": "동료랑 티타임",
+          "archetypes": [
+            "도시 직장인"
+          ]
+        },
+        {
+          "text": "아침 모닝커피",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "점심 후 커피",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "친구 만나서",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "혼자 멍때리러",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "당 떨어져서",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "리포트 쓰다가",
+          "archetypes": [
+            "학생/알바"
+          ]
+        },
+        {
+          "text": "면접 대기하며",
+          "archetypes": [
+            "취준·지원"
+          ]
+        },
+        {
+          "text": "시황 확인하며",
+          "archetypes": [
+            "투자적극형"
+          ]
+        },
+        {
+          "text": "사이렌오더로 미리 주문",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "텀블러 할인 받음",
+          "archetypes": [
+            "절약·저축형"
+          ]
+        },
+        {
+          "text": "신메뉴 궁금해서",
+          "archetypes": [
+            "소비·구독형"
+          ]
+        }
+      ]
+    },
+    "카페/간식 > 디저트/떡": {
+      "fill_rate_hint": 0.24,
+      "memos": [
+        {
+          "text": "팀 간식 돌리기",
+          "archetypes": [
+            "도시 직장인"
+          ]
+        },
+        {
+          "text": "스트레스 받아서",
+          "archetypes": [
+            "소비·구독형"
+          ]
+        },
+        {
+          "text": "생일 케이크 픽업",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "부모님 드릴 떡",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "시험 잘 보라고",
+          "archetypes": [
+            "학생/알바"
+          ]
+        },
+        {
+          "text": "합격 기원 떡",
+          "archetypes": [
+            "취준·지원"
+          ]
+        },
+        {
+          "text": "당충전",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "회의 간식",
+          "archetypes": [
+            "도시 직장인"
+          ]
+        },
+        {
+          "text": "조카 선물",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "신상 디저트 궁금해서",
+          "archetypes": [
+            "소비·구독형"
+          ]
+        },
+        {
+          "text": "할인 쿠폰 써서",
+          "archetypes": [
+            "절약·저축형"
+          ]
+        }
+      ]
+    },
+    "교통 > 대중교통": {
+      "fill_rate_hint": 0.12,
+      "memos": [
+        {
+          "text": "출퇴근",
+          "archetypes": [
+            "도시 직장인"
+          ]
+        },
+        {
+          "text": "면접 이동",
+          "archetypes": [
+            "취준·지원"
+          ]
+        },
+        {
+          "text": "학교 통학",
+          "archetypes": [
+            "학생/알바"
+          ]
+        },
+        {
+          "text": "클라이언트 미팅 이동",
+          "archetypes": [
+            "프리랜서"
+          ]
+        },
+        {
+          "text": "임장 이동",
+          "archetypes": [
+            "청약·내집마련형"
+          ]
+        },
+        {
+          "text": "환승 실패로 재승차",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "주말 나들이",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "정기권 충전",
+          "archetypes": [
+            "전체"
+          ]
+        }
+      ]
+    },
+    "교통 > 택시": {
+      "fill_rate_hint": 0.2,
+      "memos": [
+        {
+          "text": "막차 놓쳐서",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "야근 택시",
+          "archetypes": [
+            "도시 직장인"
+          ]
+        },
+        {
+          "text": "짐이 많아서",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "비 와서 택시",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "면접 늦을까봐",
+          "archetypes": [
+            "취준·지원"
+          ]
+        },
+        {
+          "text": "술자리 끝나고",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "공항 이동",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "병원 이동",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "무거운 서류 들고 임장",
+          "archetypes": [
+            "청약·내집마련형"
+          ]
+        },
+        {
+          "text": "컨디션 안 좋아서",
+          "archetypes": [
+            "전체"
+          ]
+        }
+      ]
+    },
+    "온라인쇼핑 > 인터넷쇼핑": {
+      "fill_rate_hint": 0.24,
+      "memos": [
+        {
+          "text": "생필품 정기구매",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "친구 생일선물",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "부모님 생신선물",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "동생 선물",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "이사 준비 물품",
+          "archetypes": [
+            "청약·내집마련형"
+          ]
+        },
+        {
+          "text": "자취 필수템",
+          "archetypes": [
+            "사회초년생"
+          ]
+        },
+        {
+          "text": "스트레스 소비",
+          "archetypes": [
+            "소비·구독형"
+          ]
+        },
+        {
+          "text": "면접용 셔츠 구매",
+          "archetypes": [
+            "취준·지원"
+          ]
+        },
+        {
+          "text": "작업용 장비 구매",
+          "archetypes": [
+            "프리랜서"
+          ]
+        },
+        {
+          "text": "특가라서 충동구매",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "장바구니 정리하다가",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "재구매",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "리뷰 이벤트 참여용",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "계획적으로 필요한 것만",
+          "archetypes": [
+            "절약·저축형"
+          ]
+        },
+        {
+          "text": "연말 선물 미리 준비",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "취미용품 구매",
+          "archetypes": [
+            "전체"
+          ]
+        }
+      ]
+    },
+    "문화/여가 > 공연/영화": {
+      "fill_rate_hint": 0.26,
+      "memos": [
+        {
+          "text": "친구랑 영화",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "소개팅",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "가족 나들이",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "혼자 힐링",
+          "archetypes": [
+            "소비·구독형"
+          ]
+        },
+        {
+          "text": "스트레스 해소용",
+          "archetypes": [
+            "도시 직장인"
+          ]
+        },
+        {
+          "text": "생일 기념 공연",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "좋아하는 가수 콘서트",
+          "archetypes": [
+            "소비·구독형"
+          ]
+        },
+        {
+          "text": "취준 스트레스 풀려고",
+          "archetypes": [
+            "취준·지원"
+          ]
+        },
+        {
+          "text": "과제 마치고 힐링",
+          "archetypes": [
+            "학생/알바"
+          ]
+        },
+        {
+          "text": "마감 후 힐링",
+          "archetypes": [
+            "프리랜서"
+          ]
+        },
+        {
+          "text": "연차 내고 낮공연",
+          "archetypes": [
+            "전체"
+          ]
+        }
+      ]
+    },
+    "문화/여가 > 도서": {
+      "fill_rate_hint": 0.2,
+      "memos": [
+        {
+          "text": "자격증 교재",
+          "archetypes": [
+            "취준·지원"
+          ]
+        },
+        {
+          "text": "전공 서적",
+          "archetypes": [
+            "학생/알바"
+          ]
+        },
+        {
+          "text": "자기계발서",
+          "archetypes": [
+            "사회초년생"
+          ]
+        },
+        {
+          "text": "투자 공부용",
+          "archetypes": [
+            "투자적극형"
+          ]
+        },
+        {
+          "text": "부동산 스터디용",
+          "archetypes": [
+            "청약·내집마련형"
+          ]
+        },
+        {
+          "text": "업무 참고서적",
+          "archetypes": [
+            "도시 직장인"
+          ]
+        },
+        {
+          "text": "소설 힐링용",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "아이 그림책 선물",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "전자책 세일해서",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "독서모임 선정도서",
+          "archetypes": [
+            "전체"
+          ]
+        }
+      ]
+    },
+    "교육/학습 > 학원/강의": {
+      "fill_rate_hint": 0.22,
+      "memos": [
+        {
+          "text": "토익 학원비",
+          "archetypes": [
+            "취준·지원"
+          ]
+        },
+        {
+          "text": "자격증반 등록",
+          "archetypes": [
+            "취준·지원"
+          ]
+        },
+        {
+          "text": "코딩 강의 결제",
+          "archetypes": [
+            "사회초년생"
+          ]
+        },
+        {
+          "text": "전공 보충 수업",
+          "archetypes": [
+            "학생/알바"
+          ]
+        },
+        {
+          "text": "이직 준비 강의",
+          "archetypes": [
+            "도시 직장인"
+          ]
+        },
+        {
+          "text": "투자 스터디 강의",
+          "archetypes": [
+            "투자적극형"
+          ]
+        },
+        {
+          "text": "포트폴리오 강의",
+          "archetypes": [
+            "프리랜서"
+          ]
+        },
+        {
+          "text": "어학원 등록",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "부동산 경매 강의",
+          "archetypes": [
+            "청약·내집마련형"
+          ]
+        },
+        {
+          "text": "자녀 교육비",
+          "archetypes": [
+            "전체"
+          ]
+        }
+      ]
+    },
+    "패션/쇼핑 > 패션": {
+      "fill_rate_hint": 0.22,
+      "memos": [
+        {
+          "text": "면접용 정장",
+          "archetypes": [
+            "취준·지원"
+          ]
+        },
+        {
+          "text": "입사 준비",
+          "archetypes": [
+            "사회초년생"
+          ]
+        },
+        {
+          "text": "계절 옷 정리",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "친구 결혼식 하객룩",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "세일해서 충동구매",
+          "archetypes": [
+            "소비·구독형"
+          ]
+        },
+        {
+          "text": "운동화 리필",
+          "archetypes": [
+            "학생/알바"
+          ]
+        },
+        {
+          "text": "출근룩 필요",
+          "archetypes": [
+            "도시 직장인"
+          ]
+        },
+        {
+          "text": "미팅 의상",
+          "archetypes": [
+            "프리랜서"
+          ]
+        },
+        {
+          "text": "생일선물",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "환절기 아우터",
+          "archetypes": [
+            "전체"
+          ]
+        }
+      ]
+    },
+    "생활 > 마트": {
+      "fill_rate_hint": 0.2,
+      "memos": [
+        {
+          "text": "일주일치 장보기",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "자취 생필품",
+          "archetypes": [
+            "사회초년생"
+          ]
+        },
+        {
+          "text": "반찬거리",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "손님 온다고 장보기",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "세일 품목 위주로",
+          "archetypes": [
+            "절약·저축형"
+          ]
+        },
+        {
+          "text": "이사 준비 생필품",
+          "archetypes": [
+            "청약·내집마련형"
+          ]
+        },
+        {
+          "text": "명절 준비",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "캠핑 준비물",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "자취방 물품 채우기",
+          "archetypes": [
+            "전체"
+          ]
+        }
+      ]
+    },
+    "생활 > 서비스구독": {
+      "fill_rate_hint": 0.14,
+      "memos": [
+        {
+          "text": "가족과 나눠쓰는 구독",
+          "archetypes": [
+            "도시 직장인"
+          ]
+        },
+        {
+          "text": "업무용 구독",
+          "archetypes": [
+            "프리랜서"
+          ]
+        },
+        {
+          "text": "자기계발용 구독",
+          "archetypes": [
+            "투자적극형"
+          ]
+        },
+        {
+          "text": "구독 그만할지 고민 중",
+          "archetypes": [
+            "절약·저축형"
+          ]
+        },
+        {
+          "text": "친구랑 반반 나눠 결제",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "무료체험 끝나고 자동결제",
+          "archetypes": [
+            "전체"
+          ]
+        }
+      ]
+    },
+    "생활 > 통신": {
+      "fill_rate_hint": 0.1,
+      "memos": [
+        {
+          "text": "데이터 추가 결제",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "알뜰폰 요금제 변경",
+          "archetypes": [
+            "절약·저축형"
+          ]
+        },
+        {
+          "text": "가족결합 할인 적용",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "해외로밍 요금",
+          "archetypes": [
+            "전체"
+          ]
+        }
+      ]
+    },
+    "생활 > 편의점": {
+      "fill_rate_hint": 0.14,
+      "memos": [
+        {
+          "text": "야근 간식",
+          "archetypes": [
+            "도시 직장인"
+          ]
+        },
+        {
+          "text": "과제하다 출출해서",
+          "archetypes": [
+            "학생/알바"
+          ]
+        },
+        {
+          "text": "택배 픽업",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "공과금 납부",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "현금 인출 대신 결제",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "숙취해소용",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "마감 중 편의점 끼니",
+          "archetypes": [
+            "프리랜서"
+          ]
+        }
+      ]
+    },
+    "저축 > 예적금/청약": {
+      "fill_rate_hint": 0.16,
+      "memos": [
+        {
+          "text": "자동이체 저축",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "청약 자격 유지용",
+          "archetypes": [
+            "청약·내집마련형"
+          ]
+        },
+        {
+          "text": "비상금 채우기",
+          "archetypes": [
+            "절약·저축형"
+          ]
+        },
+        {
+          "text": "첫 적금 개설 기념",
+          "archetypes": [
+            "사회초년생"
+          ]
+        },
+        {
+          "text": "만기 재예치",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "이자율 비교해서 신규가입",
+          "archetypes": [
+            "투자적극형"
+          ]
+        },
+        {
+          "text": "연말정산용 청약저축",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "독립자금 모으기",
+          "archetypes": [
+            "학생/알바"
+          ]
+        }
+      ]
+    },
+    "주거 > 월세/관리비": {
+      "fill_rate_hint": 0.18,
+      "memos": [
+        {
+          "text": "이번 달 관리비",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "월세 자동이체",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "관리비 인상 반영",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "난방비 포함 관리비",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "이사 정산 관리비",
+          "archetypes": [
+            "청약·내집마련형"
+          ]
+        },
+        {
+          "text": "공동관리비 분담",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "전세대출 이자 별도 확인",
+          "archetypes": [
+            "전체"
+          ]
+        }
+      ]
+    },
+    "투자 > 국내주식/ETF": {
+      "fill_rate_hint": 0.2,
+      "memos": [
+        {
+          "text": "분할매수",
+          "archetypes": [
+            "투자적극형"
+          ]
+        },
+        {
+          "text": "리밸런싱",
+          "archetypes": [
+            "투자적극형"
+          ]
+        },
+        {
+          "text": "적립식 매수",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "첫 투자 시작",
+          "archetypes": [
+            "사회초년생"
+          ]
+        },
+        {
+          "text": "실적 발표 보고 매수",
+          "archetypes": [
+            "투자적극형"
+          ]
+        },
+        {
+          "text": "장기투자 목적",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "소액으로 시작",
+          "archetypes": [
+            "학생/알바"
+          ]
+        },
+        {
+          "text": "포트폴리오 분산",
+          "archetypes": [
+            "고소득 FIRE형"
+          ]
+        },
+        {
+          "text": "배당주 추가매수",
+          "archetypes": [
+            "고소득 FIRE형"
+          ]
+        }
+      ]
+    },
+    "투자 > 매도대금": {
+      "fill_rate_hint": 0.18,
+      "memos": [
+        {
+          "text": "차익 실현",
+          "archetypes": [
+            "투자적극형"
+          ]
+        },
+        {
+          "text": "리밸런싱 매도",
+          "archetypes": [
+            "투자적극형"
+          ]
+        },
+        {
+          "text": "손절",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "목표가 도달 매도",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "현금 비중 확보",
+          "archetypes": [
+            "고소득 FIRE형"
+          ]
+        },
+        {
+          "text": "급전 필요해서 일부 매도",
+          "archetypes": [
+            "전체"
+          ]
+        }
+      ]
+    },
+    "금융수입 > 캐시백": {
+      "fill_rate_hint": 0.1,
+      "memos": [
+        {
+          "text": "카드 캐시백 입금",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "이벤트 리워드 지급",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "추천인 리워드",
+          "archetypes": [
+            "전체"
+          ]
+        }
+      ]
+    },
+    "기타수입 > 급여/용역": {
+      "fill_rate_hint": 0.16,
+      "memos": [
+        {
+          "text": "외주 정산 입금",
+          "archetypes": [
+            "프리랜서"
+          ]
+        },
+        {
+          "text": "부업 정산",
+          "archetypes": [
+            "사회초년생"
+          ]
+        },
+        {
+          "text": "클라이언트 대금 입금",
+          "archetypes": [
+            "프리랜서"
+          ]
+        },
+        {
+          "text": "공모전 상금",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "설문조사 참여비",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "과외비 입금",
+          "archetypes": [
+            "학생/알바"
+          ]
+        }
+      ]
+    },
+    "근로소득 > 급여": {
+      "fill_rate_hint": 0.1,
+      "memos": [
+        {
+          "text": "월급날",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "첫 월급",
+          "archetypes": [
+            "사회초년생"
+          ]
+        },
+        {
+          "text": "상여금 포함",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "연봉 인상분 반영",
+          "archetypes": [
+            "도시 직장인"
+          ]
+        },
+        {
+          "text": "성과급 별도 입금",
+          "archetypes": [
+            "고소득 FIRE형"
+          ]
+        }
+      ]
+    },
+    "근로소득 > 급여/용역": {
+      "fill_rate_hint": 0.12,
+      "memos": [
+        {
+          "text": "계약직 급여 입금",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "인턴 실습수당",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "파견직 급여",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "국비교육 훈련수당",
+          "archetypes": [
+            "취준·지원"
+          ]
+        }
+      ]
+    },
+    "금융 > 보험": {
+      "fill_rate_hint": 0.12,
+      "memos": [
+        {
+          "text": "실손보험료 자동이체",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "자동차보험 갱신",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "여행자보험 가입",
+          "archetypes": [
+            "고소득 FIRE형"
+          ]
+        },
+        {
+          "text": "보장 분석 후 신규가입",
+          "archetypes": [
+            "절약·저축형"
+          ]
+        }
+      ]
+    },
+    "여행/숙박 > 숙박": {
+      "fill_rate_hint": 0.32,
+      "memos": [
+        {
+          "text": "연차 내고 여행",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "친구들과 여행",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "가족여행",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "혼자만의 시간",
+          "archetypes": [
+            "고소득 FIRE형"
+          ]
+        },
+        {
+          "text": "워케이션",
+          "archetypes": [
+            "프리랜서"
+          ]
+        },
+        {
+          "text": "취준 스트레스 풀려고 국내여행",
+          "archetypes": [
+            "취준·지원"
+          ]
+        },
+        {
+          "text": "졸업여행",
+          "archetypes": [
+            "학생/알바"
+          ]
+        },
+        {
+          "text": "생일 기념 여행",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "특가 예약",
+          "archetypes": [
+            "절약·저축형"
+          ]
+        },
+        {
+          "text": "장기투숙 할인 적용",
+          "archetypes": [
+            "고소득 FIRE형"
+          ]
+        }
+      ]
+    },
+    "뷰티/미용 > 화장품": {
+      "fill_rate_hint": 0.22,
+      "memos": [
+        {
+          "text": "면접용 화장품 구매",
+          "archetypes": [
+            "취준·지원"
+          ]
+        },
+        {
+          "text": "기초템 재구매",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "신제품 궁금해서",
+          "archetypes": [
+            "소비·구독형"
+          ]
+        },
+        {
+          "text": "선물용 세트",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "세일기간 몰아사기",
+          "archetypes": [
+            "절약·저축형"
+          ]
+        },
+        {
+          "text": "피부 트러블로 새 제품",
+          "archetypes": [
+            "전체"
+          ]
+        }
+      ]
+    },
+    "의료/건강 > 약국": {
+      "fill_rate_hint": 0.24,
+      "memos": [
+        {
+          "text": "감기약",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "영양제 정기구매",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "소화제",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "두통약",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "상비약 채우기",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "병원 처방약 수령",
+          "archetypes": [
+            "전체"
+          ]
+        },
+        {
+          "text": "멀미약",
+          "archetypes": [
+            "고소득 FIRE형"
+          ]
+        },
+        {
+          "text": "체력 보충용 영양제",
+          "archetypes": [
+            "도시 직장인"
+          ]
+        }
+      ]
+    }
+  }
+}

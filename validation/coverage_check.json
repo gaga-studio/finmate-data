@@ -1,0 +1,273 @@
+{
+  "status": "PASS",
+  "n_checks": 44,
+  "n_pass": 44,
+  "n_fail": 0,
+  "n_distinct_gap_ids_covered": 25,
+  "checks": [
+    {
+      "gap_id": "G1",
+      "name": "app_sessions — 친구 '함께한 시간'",
+      "status": "PASS",
+      "detail": "app_sessions: 179270행, cols=['persona_id', 'date', 'session_count', 'total_minutes']"
+    },
+    {
+      "gap_id": "G2",
+      "name": "sync_events — 오프라인 결과/온보딩 연결",
+      "status": "PASS",
+      "detail": "sync_events: 158298행, cols=['persona_id', 'sync_at', 'sync_type', 'new_tx_count']"
+    },
+    {
+      "gap_id": "G3",
+      "name": "raid_log — 재도전 횟수·최고 기록",
+      "status": "PASS",
+      "detail": "raid_log: 9022행, cols=['goal_id', 'persona_id', 'attempt_no', 'attempt_at', 'progress_pct', 'best_progress_so_far']"
+    },
+    {
+      "gap_id": "G4",
+      "name": "reward_boxes — 보상 상자 진행률·타이머",
+      "status": "PASS",
+      "detail": "reward_boxes: 7046행, cols=['box_id', 'persona_id', 'box_tier', 'granted_at', 'status']"
+    },
+    {
+      "gap_id": "G5",
+      "name": "titles_earned/title_catalog — 칭호",
+      "status": "PASS",
+      "detail": "titles_earned: 12129행, cols=['persona_id', 'title_id', 'earned_at']"
+    },
+    {
+      "gap_id": "G5",
+      "name": "title_catalog — 칭호 카탈로그",
+      "status": "PASS",
+      "detail": "title_catalog: 8행, cols=['title_id', 'name', 'criteria_desc']"
+    },
+    {
+      "gap_id": "G6",
+      "name": "retrospectives — 습관 회고",
+      "status": "PASS",
+      "detail": "retrospectives: 34565행, cols=['persona_id', 'week_start', 'week_end', 'ai_draft_text']"
+    },
+    {
+      "gap_id": "G7",
+      "name": "point_ledger — 포인트 잔액·내역",
+      "status": "PASS",
+      "detail": "point_ledger: 79659행, cols=['persona_id', 'date', 'delta', 'balance_after', 'event_type']"
+    },
+    {
+      "gap_id": "G7",
+      "name": "point_catalog — 포인트 사용처 카탈로그",
+      "status": "PASS",
+      "detail": "point_catalog: 4행, cols=['item_id', 'name', 'cost_point']"
+    },
+    {
+      "gap_id": "G8",
+      "name": "bookmarks — 찜하기",
+      "status": "PASS",
+      "detail": "bookmarks: 917행, cols=['persona_id', 'bookmarked_persona_id', 'bookmarked_at']"
+    },
+    {
+      "gap_id": "G9",
+      "name": "privacy_settings — 공개범위·철회",
+      "status": "PASS",
+      "detail": "privacy_settings: 2000행, cols=['persona_id', 'stats_visibility', 'feed_visibility', 'friend_compare_visibility', 'goal_visibility']"
+    },
+    {
+      "gap_id": "G10",
+      "name": "quiz_log — 퀴즈 풀이 로그",
+      "status": "PASS",
+      "detail": "quiz_log: 14284행, cols=['persona_id', 'quiz_id', 'category', 'correct']"
+    },
+    {
+      "gap_id": "G10",
+      "name": "quiz_bank — 금융 퀴즈 25문항",
+      "status": "PASS",
+      "detail": "quiz_bank 문항 수=25 (기대값 25)"
+    },
+    {
+      "gap_id": "G11",
+      "name": "streaks — 친구 페어 스트릭 유형",
+      "status": "PASS",
+      "detail": "streak_type 분포={'pair_daily': 27660, 'personal_daily': 2000, 'saving_monthly': 2000}"
+    },
+    {
+      "gap_id": "G12",
+      "name": "stats_history — 30일 추세/일별 스탯 델타",
+      "status": "PASS",
+      "detail": "stats_history: 388000행, cols=['persona_id', 'date', 'defense_score', 'saving_score', 'invest_score']"
+    },
+    {
+      "gap_id": "G13",
+      "name": "metrics_monthly.emergency_months — 비상금 개월수",
+      "status": "PASS",
+      "detail": "metrics_monthly: 14000행, cols=['emergency_months']"
+    },
+    {
+      "gap_id": "G14",
+      "name": "routine_summaries — 성장 방식/빌드 원천",
+      "status": "PASS",
+      "detail": "routine_summaries: 3939행, cols=['persona_id', 'routine', 'frequency', 'ratio_pct', 'maintained_months']"
+    },
+    {
+      "gap_id": "G15",
+      "name": "goal_candidates — 가볍게/표준/도전 후보",
+      "status": "PASS",
+      "detail": "goal_candidates: 22000행, cols=['persona_id', 'template_id', 'baseline', 'reference', 'candidates']"
+    },
+    {
+      "gap_id": "G15",
+      "name": "boss_instances — 보스 세트(단계별 HP)",
+      "status": "PASS",
+      "detail": "boss_instances: 5463행, cols=['goal_id', 'persona_id', 'boss_template_id', 'boss_name', 'cleared']"
+    },
+    {
+      "gap_id": "G15",
+      "name": "level_rules — XP→레벨 곡선",
+      "status": "PASS",
+      "detail": "level_rules: 60행, cols=['level', 'xp_required_delta', 'xp_required_cumulative']"
+    },
+    {
+      "gap_id": "G16",
+      "name": "profile.json — 부양 여부(dependents) 전원 존재",
+      "status": "PASS",
+      "detail": "결측 0명"
+    },
+    {
+      "gap_id": "G16",
+      "name": "profile.json — 소득형태(income_regularity) 전원 존재",
+      "status": "PASS",
+      "detail": "결측 0명"
+    },
+    {
+      "gap_id": "G17",
+      "name": "cluster_profiles — 유사그룹 프로파일",
+      "status": "PASS",
+      "detail": "cluster_profiles: 10행, cols=['cluster_id', 'size', 'description', 'avg_defense_score', 'avg_saving_score', 'avg_invest_score']"
+    },
+    {
+      "gap_id": "G17",
+      "name": "features.cluster_id — 군집 배정",
+      "status": "PASS",
+      "detail": "features: 2000행, cols=['persona_id', 'cluster_id']"
+    },
+    {
+      "gap_id": "G17",
+      "name": "cluster_profiles — 군집당 최소 인원(SPEC §8: 2,000명 기준 100+, n=2000 기준 100+)",
+      "status": "PASS",
+      "detail": "최소 군집 크기=138, 기준=100"
+    },
+    {
+      "gap_id": "G18",
+      "name": "api/card 카드_목록_조회 — 실명 카드 카탈로그 사용",
+      "status": "PASS",
+      "detail": "표본 50명 중 실명 카드 6종 확인: ['KB 청춘대로 체크카드', '신한 Deep Dream 체크', '어피치 스윗 체크카드', '토스뱅크 체크카드', '프렌즈 체크카드', '하나 원더 체크카드']"
+    },
+    {
+      "gap_id": "G19",
+      "name": "feed_events.stat_delta — 피드 스탯 델타",
+      "status": "PASS",
+      "detail": "feed_events: 10000행, cols=['viewer_persona_id', 'subject_persona_id', 'event_type', 'stat_delta', 'event_date']"
+    },
+    {
+      "gap_id": "G20",
+      "name": "budgets_daily — 일 예산 규칙",
+      "status": "PASS",
+      "detail": "budgets_daily: 388000행, cols=['persona_id', 'date', 'cumulative_spend_krw', 'daily_budget_krw']"
+    },
+    {
+      "gap_id": "G20",
+      "name": "budgets_monthly — 월 예산",
+      "status": "PASS",
+      "detail": "budgets_monthly: 14000행, cols=['persona_id', 'month', 'month_budget_krw', 'month_spend_krw', 'usage_rate']"
+    },
+    {
+      "gap_id": "G21",
+      "name": "friend_group_stats — 친구그룹 집계(k>=10 게이트)",
+      "status": "PASS",
+      "detail": "friend_group_stats: 2000행, cols=['persona_id', 'friend_count', 'locked', 'top_savings_product']"
+    },
+    {
+      "gap_id": "G22",
+      "name": "goal_history — 완료 이력",
+      "status": "PASS",
+      "detail": "goal_history: 735행, cols=['persona_id', 'template_id', 'goal_type', 'achieved_at']"
+    },
+    {
+      "gap_id": "G22",
+      "name": "active_goals.user_given_name — 목표 명명",
+      "status": "PASS",
+      "detail": "active_goals: 2000행, cols=['user_given_name']"
+    },
+    {
+      "gap_id": "G22",
+      "name": "goal_history — '자금 모으기'(GOAL-SAVE-LUMP) 달성자 수 (기준 300명, n=2000)",
+      "status": "PASS",
+      "detail": "달성자=393명, 기준=300명"
+    },
+    {
+      "gap_id": "G23",
+      "name": "quest_log.source — 퀘스트 출처(AI/빌드 따라하기)",
+      "status": "PASS",
+      "detail": "quest_log: 112594행, cols=['source']"
+    },
+    {
+      "gap_id": "G23",
+      "name": "quest_log.source — {ai_recommend, build_follow} 두 출처 모두 존재",
+      "status": "PASS",
+      "detail": "관측된 source={'build_follow', 'ai_recommend'}"
+    },
+    {
+      "gap_id": "G24",
+      "name": "goal_templates — '자금 모으기'(GOAL-SAVE-LUMP) 템플릿 존재",
+      "status": "PASS",
+      "detail": "templateId 목록=['GOAL-SAVE-LUMP', 'GOAL-SAVE-RATE', 'GOAL-SAVE-EMERGENCY', 'GOAL-SAVE-AUTOSETUP', 'GOAL-SPEND-CAFE-RANGE', 'GOAL-SPEND-DINING-RANGE', 'GOAL-SPEND-RATIO-RANGE', 'GOAL-SPEND-BUDGET-RANGE', 'GOAL-SPEND-SUBSCRIPTION-CUT', 'GOAL-INVEST-START', 'GOAL-INVEST-CHECKUP', 'GOAL-LEARN-FINANCE']"
+    },
+    {
+      "gap_id": "G24",
+      "name": "quest_templates — 서브퀘 후보 8종 전부 존재",
+      "status": "PASS",
+      "detail": "8종 전부 확인"
+    },
+    {
+      "gap_id": "G25",
+      "name": "routine_summaries — 4필드 정규화(루틴/빈도/비율/유지)",
+      "status": "PASS",
+      "detail": "routine_summaries: 3939행, cols=['routine', 'frequency', 'ratio_pct', 'maintained_months']"
+    },
+    {
+      "gap_id": "G25",
+      "name": "routine_summaries — 절대금액 컬럼 없음(비율/빈도만)",
+      "status": "PASS",
+      "detail": "columns=['persona_id', 'routine', 'frequency', 'ratio_pct', 'maintained_months']"
+    },
+    {
+      "gap_id": "G24",
+      "name": "validate_templates.py 재사용 — goal/quest/quiz 템플릿 정합성",
+      "status": "PASS",
+      "detail": "====================================================================== (exit=0)"
+    },
+    {
+      "gap_id": "SCREEN-홈",
+      "name": "stats — 캐릭터 스탯 3종 + XP/레벨",
+      "status": "PASS",
+      "detail": "stats: 14000행, cols=['persona_id', 'month', 'defense_score', 'saving_score', 'invest_score', 'xp', 'level', 'level_progress']"
+    },
+    {
+      "gap_id": "SCREEN-퀘스트",
+      "name": "quest_log.status — 탭 4종에 대응하는 상태값",
+      "status": "PASS",
+      "detail": "관측된 status={'완료', '만료', '참여가능', '진행중'}"
+    },
+    {
+      "gap_id": "SCREEN-퀘스트",
+      "name": "point_catalog — 포인트 사용처 목업 카탈로그(RPG §12)",
+      "status": "PASS",
+      "detail": "4종"
+    },
+    {
+      "gap_id": "SCREEN-기록",
+      "name": "balance_monthly — 총자산 곡선(빌드따라하기 예측선)",
+      "status": "PASS",
+      "detail": "balance_monthly: 14000행, cols=['persona_id', 'month', 'cumulative_net_asset_change_krw']"
+    }
+  ]
+}

@@ -1,0 +1,1337 @@
+{
+  "x-api-tran-id": "P0500-카드-014-P0500-CARD-01",
+  "rsp_code": "00000",
+  "rsp_msg": "SUCCESS",
+  "next_page": null,
+  "purchase_cnt": 166,
+  "purchase_list": [
+    {
+      "approved_num": "AP0500000139",
+      "merchant_name": "금호동책방",
+      "merchant_regno": "288-25-55860",
+      "purchase_dtime": "20260715224045",
+      "purchase_amt": 22400.0,
+      "transaction_id": "P0500-T0307"
+    },
+    {
+      "approved_num": "AP0500000151",
+      "merchant_name": "성수동 마을버스",
+      "merchant_regno": "376-26-83682",
+      "purchase_dtime": "20260715094348",
+      "purchase_amt": 8100.0,
+      "transaction_id": "P0500-T0330"
+    },
+    {
+      "approved_num": "AP0500000136",
+      "merchant_name": "금호동알뜰폰샵",
+      "merchant_regno": "892-20-42307",
+      "purchase_dtime": "20260714193954",
+      "purchase_amt": 20000.0,
+      "transaction_id": "P0500-T0301"
+    },
+    {
+      "approved_num": "AP0500000146",
+      "merchant_name": "옥수동 마을버스",
+      "merchant_regno": "524-70-64555",
+      "purchase_dtime": "20260714094010",
+      "purchase_amt": 7000.0,
+      "transaction_id": "P0500-T0318"
+    },
+    {
+      "approved_num": "AP0500000138",
+      "merchant_name": "북센",
+      "merchant_regno": "189-45-10437",
+      "purchase_dtime": "20260713152322",
+      "purchase_amt": 13200.0,
+      "transaction_id": "P0500-T0305"
+    },
+    {
+      "approved_num": "AP0500000155",
+      "merchant_name": "기후동행카드",
+      "merchant_regno": "886-76-49875",
+      "purchase_dtime": "20260713085749",
+      "purchase_amt": 7200.0,
+      "transaction_id": "P0500-T0337"
+    },
+    {
+      "approved_num": "AP0500000157",
+      "merchant_name": "캐시비",
+      "merchant_regno": "485-42-19752",
+      "purchase_dtime": "20260713082755",
+      "purchase_amt": 1800.0,
+      "transaction_id": "P0500-T0340"
+    },
+    {
+      "approved_num": "AP0500000162",
+      "merchant_name": "K-패스",
+      "merchant_regno": "537-15-83941",
+      "purchase_dtime": "20260712193721",
+      "purchase_amt": 5320.0,
+      "transaction_id": "P0500-T0354"
+    },
+    {
+      "approved_num": "AP0500000147",
+      "merchant_name": "코레일톡",
+      "merchant_regno": "131-37-61017",
+      "purchase_dtime": "20260712090712",
+      "purchase_amt": 1500.0,
+      "transaction_id": "P0500-T0320"
+    },
+    {
+      "approved_num": "AP0500000156",
+      "merchant_name": "코레일톡",
+      "merchant_regno": "131-37-61017",
+      "purchase_dtime": "20260711230223",
+      "purchase_amt": 6600.0,
+      "transaction_id": "P0500-T0339"
+    },
+    {
+      "approved_num": "AP0500000150",
+      "merchant_name": "성수동 환승센터",
+      "merchant_regno": "103-33-39292",
+      "purchase_dtime": "20260711224011",
+      "purchase_amt": 2700.0,
+      "transaction_id": "P0500-T0329"
+    },
+    {
+      "approved_num": "AP0500000149",
+      "merchant_name": "티머니",
+      "merchant_regno": "667-68-65735",
+      "purchase_dtime": "20260711182537",
+      "purchase_amt": 6700.0,
+      "transaction_id": "P0500-T0327"
+    },
+    {
+      "approved_num": "AP0500000159",
+      "merchant_name": "티머니",
+      "merchant_regno": "667-68-65735",
+      "purchase_dtime": "20260711181117",
+      "purchase_amt": 4100.0,
+      "transaction_id": "P0500-T0346"
+    },
+    {
+      "approved_num": "AP0500000165",
+      "merchant_name": "CU 행당동점",
+      "merchant_regno": "186-10-40714",
+      "purchase_dtime": "20260711170850",
+      "purchase_amt": 17100.0,
+      "transaction_id": "P0500-T0361"
+    },
+    {
+      "approved_num": "AP0500000141",
+      "merchant_name": "스카이에듀",
+      "merchant_regno": "204-47-58008",
+      "purchase_dtime": "20260710130604",
+      "purchase_amt": 66800.0,
+      "transaction_id": "P0500-T0310"
+    },
+    {
+      "approved_num": "AP0500000143",
+      "merchant_name": "금호동콜택시",
+      "merchant_regno": "703-50-57738",
+      "purchase_dtime": "20260708185024",
+      "purchase_amt": 3700.0,
+      "transaction_id": "P0500-T0313"
+    },
+    {
+      "approved_num": "AP0500000142",
+      "merchant_name": "반디앤루니스",
+      "merchant_regno": "868-74-43289",
+      "purchase_dtime": "20260708153518",
+      "purchase_amt": 18200.0,
+      "transaction_id": "P0500-T0312"
+    },
+    {
+      "approved_num": "AP0500000153",
+      "merchant_name": "옥수동 마을버스",
+      "merchant_regno": "524-70-64555",
+      "purchase_dtime": "20260708082114",
+      "purchase_amt": 5500.0,
+      "transaction_id": "P0500-T0334"
+    },
+    {
+      "approved_num": "AP0500000145",
+      "merchant_name": "옥수동 마을버스",
+      "merchant_regno": "524-70-64555",
+      "purchase_dtime": "20260707232942",
+      "purchase_amt": 3400.0,
+      "transaction_id": "P0500-T0317"
+    },
+    {
+      "approved_num": "AP0500000152",
+      "merchant_name": "캐시비",
+      "merchant_regno": "485-42-19752",
+      "purchase_dtime": "20260707184345",
+      "purchase_amt": 7000.0,
+      "transaction_id": "P0500-T0333"
+    },
+    {
+      "approved_num": "AP0500000161",
+      "merchant_name": "이지패스",
+      "merchant_regno": "650-31-28811",
+      "purchase_dtime": "20260706232551",
+      "purchase_amt": 7500.0,
+      "transaction_id": "P0500-T0350"
+    },
+    {
+      "approved_num": "AP0500000158",
+      "merchant_name": "왕십리 마을버스",
+      "merchant_regno": "875-63-33505",
+      "purchase_dtime": "20260706230102",
+      "purchase_amt": 3600.0,
+      "transaction_id": "P0500-T0343"
+    },
+    {
+      "approved_num": "AP0500000166",
+      "merchant_name": "CU 옥수동점",
+      "merchant_regno": "498-78-28307",
+      "purchase_dtime": "20260706223411",
+      "purchase_amt": 19600.0,
+      "transaction_id": "P0500-T0363"
+    },
+    {
+      "approved_num": "AP0500000137",
+      "merchant_name": "옥수동책방",
+      "merchant_regno": "840-47-18303",
+      "purchase_dtime": "20260706173730",
+      "purchase_amt": 18900.0,
+      "transaction_id": "P0500-T0304"
+    },
+    {
+      "approved_num": "AP0500000163",
+      "merchant_name": "응봉동슈퍼마켓",
+      "merchant_regno": "870-40-47536",
+      "purchase_dtime": "20260706103636",
+      "purchase_amt": 9100.0,
+      "transaction_id": "P0500-T0355"
+    },
+    {
+      "approved_num": "AP0500000164",
+      "merchant_name": "왕십리청과마트",
+      "merchant_regno": "792-28-39653",
+      "purchase_dtime": "20260705193349",
+      "purchase_amt": 10609.0,
+      "transaction_id": "P0500-T0360"
+    },
+    {
+      "approved_num": "AP0500000140",
+      "merchant_name": "리디북스",
+      "merchant_regno": "269-11-11982",
+      "purchase_dtime": "20260705155822",
+      "purchase_amt": 12600.0,
+      "transaction_id": "P0500-T0309"
+    },
+    {
+      "approved_num": "AP0500000144",
+      "merchant_name": "타다",
+      "merchant_regno": "477-75-41598",
+      "purchase_dtime": "20260704073632",
+      "purchase_amt": 7478.0,
+      "transaction_id": "P0500-T0316"
+    },
+    {
+      "approved_num": "AP0500000160",
+      "merchant_name": "금호동 마을버스",
+      "merchant_regno": "516-35-56370",
+      "purchase_dtime": "20260703225814",
+      "purchase_amt": 5600.0,
+      "transaction_id": "P0500-T0347"
+    },
+    {
+      "approved_num": "AP0500000148",
+      "merchant_name": "K-패스",
+      "merchant_regno": "537-15-83941",
+      "purchase_dtime": "20260703185839",
+      "purchase_amt": 3100.0,
+      "transaction_id": "P0500-T0326"
+    },
+    {
+      "approved_num": "AP0500000154",
+      "merchant_name": "원패스",
+      "merchant_regno": "611-48-47639",
+      "purchase_dtime": "20260703081235",
+      "purchase_amt": 1200.0,
+      "transaction_id": "P0500-T0335"
+    },
+    {
+      "approved_num": "AP0500000131",
+      "merchant_name": "금호동슈퍼마켓",
+      "merchant_regno": "835-35-14918",
+      "purchase_dtime": "20260630170749",
+      "purchase_amt": 7400.0,
+      "transaction_id": "P0500-T0288"
+    },
+    {
+      "approved_num": "AP0500000115",
+      "merchant_name": "응봉동피자배달",
+      "merchant_regno": "157-63-33635",
+      "purchase_dtime": "20260630130319",
+      "purchase_amt": 1200.0,
+      "transaction_id": "P0500-T0265"
+    },
+    {
+      "approved_num": "AP0500000112",
+      "merchant_name": "옥수동카페",
+      "merchant_regno": "504-22-36000",
+      "purchase_dtime": "20260628111331",
+      "purchase_amt": 1800.0,
+      "transaction_id": "P0500-T0257"
+    },
+    {
+      "approved_num": "AP0500000117",
+      "merchant_name": "행당동탕수육배달",
+      "merchant_regno": "118-24-80709",
+      "purchase_dtime": "20260627181412",
+      "purchase_amt": 2300.0,
+      "transaction_id": "P0500-T0269"
+    },
+    {
+      "approved_num": "AP0500000122",
+      "merchant_name": "H&M",
+      "merchant_regno": "762-81-60697",
+      "purchase_dtime": "20260626223425",
+      "purchase_amt": 46300.0,
+      "transaction_id": "P0500-T0276"
+    },
+    {
+      "approved_num": "AP0500000121",
+      "merchant_name": "챗GPT 플러스",
+      "merchant_regno": "186-68-80222",
+      "purchase_dtime": "20260624225205",
+      "purchase_amt": 40800.0,
+      "transaction_id": "P0500-T0275"
+    },
+    {
+      "approved_num": "AP0500000128",
+      "merchant_name": "CJ온스타일",
+      "merchant_regno": "401-75-25407",
+      "purchase_dtime": "20260622200234",
+      "purchase_amt": 120900.0,
+      "transaction_id": "P0500-T0284"
+    },
+    {
+      "approved_num": "AP0500000114",
+      "merchant_name": "요기요",
+      "merchant_regno": "348-79-83434",
+      "purchase_dtime": "20260622112224",
+      "purchase_amt": 3100.0,
+      "transaction_id": "P0500-T0264"
+    },
+    {
+      "approved_num": "AP0500000123",
+      "merchant_name": "금호동독서논술교실",
+      "merchant_regno": "502-10-44492",
+      "purchase_dtime": "20260620210950",
+      "purchase_amt": 23200.0,
+      "transaction_id": "P0500-T0277"
+    },
+    {
+      "approved_num": "AP0500000103",
+      "merchant_name": "사근동닭갈비",
+      "merchant_regno": "172-66-74005",
+      "purchase_dtime": "20260619201332",
+      "purchase_amt": 2700.0,
+      "transaction_id": "P0500-T0244"
+    },
+    {
+      "approved_num": "AP0500000135",
+      "merchant_name": "GS25 금호동점",
+      "merchant_regno": "893-31-26799",
+      "purchase_dtime": "20260619124759",
+      "purchase_amt": 13212.0,
+      "transaction_id": "P0500-T0297"
+    },
+    {
+      "approved_num": "AP0500000127",
+      "merchant_name": "트렌비",
+      "merchant_regno": "528-36-64556",
+      "purchase_dtime": "20260619100301",
+      "purchase_amt": 146100.0,
+      "transaction_id": "P0500-T0283"
+    },
+    {
+      "approved_num": "AP0500000111",
+      "merchant_name": "행당동로스터리",
+      "merchant_regno": "181-21-20529",
+      "purchase_dtime": "20260618202050",
+      "purchase_amt": 4700.0,
+      "transaction_id": "P0500-T0256"
+    },
+    {
+      "approved_num": "AP0500000130",
+      "merchant_name": "롯데마트",
+      "merchant_regno": "267-68-34628",
+      "purchase_dtime": "20260618141410",
+      "purchase_amt": 8000.0,
+      "transaction_id": "P0500-T0287"
+    },
+    {
+      "approved_num": "AP0500000106",
+      "merchant_name": "왕십리백반",
+      "merchant_regno": "365-36-34266",
+      "purchase_dtime": "20260618125242",
+      "purchase_amt": 1600.0,
+      "transaction_id": "P0500-T0248"
+    },
+    {
+      "approved_num": "AP0500000102",
+      "merchant_name": "옥수동청국장",
+      "merchant_regno": "322-87-36724",
+      "purchase_dtime": "20260617212358",
+      "purchase_amt": 2500.0,
+      "transaction_id": "P0500-T0241"
+    },
+    {
+      "approved_num": "AP0500000105",
+      "merchant_name": "금호동추어탕",
+      "merchant_regno": "173-43-34497",
+      "purchase_dtime": "20260615091613",
+      "purchase_amt": 2800.0,
+      "transaction_id": "P0500-T0247"
+    },
+    {
+      "approved_num": "AP0500000101",
+      "merchant_name": "금호동알뜰폰샵",
+      "merchant_regno": "892-20-42307",
+      "purchase_dtime": "20260614181520",
+      "purchase_amt": 20000.0,
+      "transaction_id": "P0500-T0231"
+    },
+    {
+      "approved_num": "AP0500000119",
+      "merchant_name": "옥수동마카롱",
+      "merchant_regno": "174-54-34128",
+      "purchase_dtime": "20260613184205",
+      "purchase_amt": 1732.0,
+      "transaction_id": "P0500-T0272"
+    },
+    {
+      "approved_num": "AP0500000126",
+      "merchant_name": "중고나라",
+      "merchant_regno": "710-28-56570",
+      "purchase_dtime": "20260613104319",
+      "purchase_amt": 177700.0,
+      "transaction_id": "P0500-T0282"
+    },
+    {
+      "approved_num": "AP0500000108",
+      "merchant_name": "응봉동육개장",
+      "merchant_regno": "207-36-48592",
+      "purchase_dtime": "20260612130151",
+      "purchase_amt": 1900.0,
+      "transaction_id": "P0500-T0251"
+    },
+    {
+      "approved_num": "AP0500000125",
+      "merchant_name": "사근동책방",
+      "merchant_regno": "298-26-55799",
+      "purchase_dtime": "20260611145048",
+      "purchase_amt": 16600.0,
+      "transaction_id": "P0500-T0280"
+    },
+    {
+      "approved_num": "AP0500000104",
+      "merchant_name": "김밥천국",
+      "merchant_regno": "868-74-82982",
+      "purchase_dtime": "20260611124825",
+      "purchase_amt": 2000.0,
+      "transaction_id": "P0500-T0246"
+    },
+    {
+      "approved_num": "AP0500000109",
+      "merchant_name": "행당동보쌈",
+      "merchant_regno": "190-68-63791",
+      "purchase_dtime": "20260611094143",
+      "purchase_amt": 2700.0,
+      "transaction_id": "P0500-T0253"
+    },
+    {
+      "approved_num": "AP0500000113",
+      "merchant_name": "폴바셋",
+      "merchant_regno": "658-44-26842",
+      "purchase_dtime": "20260611080802",
+      "purchase_amt": 961.0,
+      "transaction_id": "P0500-T0259"
+    },
+    {
+      "approved_num": "AP0500000116",
+      "merchant_name": "행당동초밥배달",
+      "merchant_regno": "593-46-50468",
+      "purchase_dtime": "20260610133031",
+      "purchase_amt": 2200.0,
+      "transaction_id": "P0500-T0268"
+    },
+    {
+      "approved_num": "AP0500000118",
+      "merchant_name": "행당동케이크전문점",
+      "merchant_regno": "628-85-38840",
+      "purchase_dtime": "20260610114216",
+      "purchase_amt": 1100.0,
+      "transaction_id": "P0500-T0271"
+    },
+    {
+      "approved_num": "AP0500000110",
+      "merchant_name": "더벤티",
+      "merchant_regno": "145-16-68218",
+      "purchase_dtime": "20260609204638",
+      "purchase_amt": 3300.0,
+      "transaction_id": "P0500-T0255"
+    },
+    {
+      "approved_num": "AP0500000107",
+      "merchant_name": "마장동설렁탕",
+      "merchant_regno": "815-77-49131",
+      "purchase_dtime": "20260609114522",
+      "purchase_amt": 2800.0,
+      "transaction_id": "P0500-T0250"
+    },
+    {
+      "approved_num": "AP0500000120",
+      "merchant_name": "스카이에듀",
+      "merchant_regno": "204-47-58008",
+      "purchase_dtime": "20260608121444",
+      "purchase_amt": 91300.0,
+      "transaction_id": "P0500-T0273"
+    },
+    {
+      "approved_num": "AP0500000134",
+      "merchant_name": "CU 마장동점",
+      "merchant_regno": "478-86-41106",
+      "purchase_dtime": "20260608103517",
+      "purchase_amt": 9900.0,
+      "transaction_id": "P0500-T0295"
+    },
+    {
+      "approved_num": "AP0500000129",
+      "merchant_name": "왕십리청과마트",
+      "merchant_regno": "792-28-39653",
+      "purchase_dtime": "20260606122007",
+      "purchase_amt": 12000.0,
+      "transaction_id": "P0500-T0286"
+    },
+    {
+      "approved_num": "AP0500000124",
+      "merchant_name": "밀리의서재",
+      "merchant_regno": "490-54-76306",
+      "purchase_dtime": "20260605204605",
+      "purchase_amt": 15900.0,
+      "transaction_id": "P0500-T0279"
+    },
+    {
+      "approved_num": "AP0500000132",
+      "merchant_name": "사근동청과마트",
+      "merchant_regno": "548-39-64865",
+      "purchase_dtime": "20260603143031",
+      "purchase_amt": 13900.0,
+      "transaction_id": "P0500-T0291"
+    },
+    {
+      "approved_num": "AP0500000133",
+      "merchant_name": "성수동슈퍼마켓",
+      "merchant_regno": "693-14-39830",
+      "purchase_dtime": "20260603142111",
+      "purchase_amt": 13852.0,
+      "transaction_id": "P0500-T0293"
+    },
+    {
+      "approved_num": "AP0500000097",
+      "merchant_name": "롯데온",
+      "merchant_regno": "188-79-13514",
+      "purchase_dtime": "20260531234921",
+      "purchase_amt": 70600.0,
+      "transaction_id": "P0500-T0213"
+    },
+    {
+      "approved_num": "AP0500000093",
+      "merchant_name": "옥수동입시학원",
+      "merchant_regno": "508-56-84677",
+      "purchase_dtime": "20260520152851",
+      "purchase_amt": 53000.0,
+      "transaction_id": "P0500-T0203"
+    },
+    {
+      "approved_num": "AP0500000096",
+      "merchant_name": "SSG닷컴",
+      "merchant_regno": "307-28-69154",
+      "purchase_dtime": "20260518105517",
+      "purchase_amt": 76800.0,
+      "transaction_id": "P0500-T0212"
+    },
+    {
+      "approved_num": "AP0500000098",
+      "merchant_name": "화해쇼핑",
+      "merchant_regno": "323-53-71309",
+      "purchase_dtime": "20260517233601",
+      "purchase_amt": 22400.0,
+      "transaction_id": "P0500-T0216"
+    },
+    {
+      "approved_num": "AP0500000092",
+      "merchant_name": "금호동알뜰폰샵",
+      "merchant_regno": "892-20-42307",
+      "purchase_dtime": "20260514164904",
+      "purchase_amt": 20000.0,
+      "transaction_id": "P0500-T0196"
+    },
+    {
+      "approved_num": "AP0500000095",
+      "merchant_name": "옥수동책방",
+      "merchant_regno": "840-47-18303",
+      "purchase_dtime": "20260514144641",
+      "purchase_amt": 10000.0,
+      "transaction_id": "P0500-T0211"
+    },
+    {
+      "approved_num": "AP0500000100",
+      "merchant_name": "GS25",
+      "merchant_regno": "130-14-54125",
+      "purchase_dtime": "20260512181323",
+      "purchase_amt": 26725.0,
+      "transaction_id": "P0500-T0221"
+    },
+    {
+      "approved_num": "AP0500000094",
+      "merchant_name": "행당동편집숍",
+      "merchant_regno": "361-58-46881",
+      "purchase_dtime": "20260511131605",
+      "purchase_amt": 57900.0,
+      "transaction_id": "P0500-T0208"
+    },
+    {
+      "approved_num": "AP0500000099",
+      "merchant_name": "GS25 옥수동점",
+      "merchant_regno": "127-82-12771",
+      "purchase_dtime": "20260506182142",
+      "purchase_amt": 5200.0,
+      "transaction_id": "P0500-T0218"
+    },
+    {
+      "approved_num": "AP0500000073",
+      "merchant_name": "왕십리 마을버스",
+      "merchant_regno": "875-63-33505",
+      "purchase_dtime": "20260430084823",
+      "purchase_amt": 18800.0,
+      "transaction_id": "P0500-T0162"
+    },
+    {
+      "approved_num": "AP0500000065",
+      "merchant_name": "마장동음악학원",
+      "merchant_regno": "789-74-66914",
+      "purchase_dtime": "20260429124133",
+      "purchase_amt": 57300.0,
+      "transaction_id": "P0500-T0148"
+    },
+    {
+      "approved_num": "AP0500000069",
+      "merchant_name": "무신사 오프라인",
+      "merchant_regno": "599-35-57238",
+      "purchase_dtime": "20260428235118",
+      "purchase_amt": 57100.0,
+      "transaction_id": "P0500-T0154"
+    },
+    {
+      "approved_num": "AP0500000066",
+      "merchant_name": "금호동독서논술교실",
+      "merchant_regno": "502-10-44492",
+      "purchase_dtime": "20260427150519",
+      "purchase_amt": 49000.0,
+      "transaction_id": "P0500-T0149"
+    },
+    {
+      "approved_num": "AP0500000068",
+      "merchant_name": "스카이에듀",
+      "merchant_regno": "204-47-58008",
+      "purchase_dtime": "20260426172320",
+      "purchase_amt": 41300.0,
+      "transaction_id": "P0500-T0151"
+    },
+    {
+      "approved_num": "AP0500000082",
+      "merchant_name": "사근동 마을버스",
+      "merchant_regno": "740-21-52387",
+      "purchase_dtime": "20260423220258",
+      "purchase_amt": 3554.0,
+      "transaction_id": "P0500-T0174"
+    },
+    {
+      "approved_num": "AP0500000075",
+      "merchant_name": "캐시비",
+      "merchant_regno": "485-42-19752",
+      "purchase_dtime": "20260422235704",
+      "purchase_amt": 5400.0,
+      "transaction_id": "P0500-T0164"
+    },
+    {
+      "approved_num": "AP0500000081",
+      "merchant_name": "금호동 마을버스",
+      "merchant_regno": "516-35-56370",
+      "purchase_dtime": "20260422075414",
+      "purchase_amt": 8000.0,
+      "transaction_id": "P0500-T0173"
+    },
+    {
+      "approved_num": "AP0500000084",
+      "merchant_name": "GS25 성수동점",
+      "merchant_regno": "829-45-48333",
+      "purchase_dtime": "20260420103624",
+      "purchase_amt": 8700.0,
+      "transaction_id": "P0500-T0176"
+    },
+    {
+      "approved_num": "AP0500000078",
+      "merchant_name": "금호동 마을버스",
+      "merchant_regno": "516-35-56370",
+      "purchase_dtime": "20260420081757",
+      "purchase_amt": 16000.0,
+      "transaction_id": "P0500-T0169"
+    },
+    {
+      "approved_num": "AP0500000088",
+      "merchant_name": "GS25 왕십리점",
+      "merchant_regno": "471-40-22151",
+      "purchase_dtime": "20260419132118",
+      "purchase_amt": 3100.0,
+      "transaction_id": "P0500-T0181"
+    },
+    {
+      "approved_num": "AP0500000074",
+      "merchant_name": "알뜰교통카드",
+      "merchant_regno": "173-77-28097",
+      "purchase_dtime": "20260418194308",
+      "purchase_amt": 11100.0,
+      "transaction_id": "P0500-T0163"
+    },
+    {
+      "approved_num": "AP0500000070",
+      "merchant_name": "이투스",
+      "merchant_regno": "175-89-62067",
+      "purchase_dtime": "20260418131641",
+      "purchase_amt": 44200.0,
+      "transaction_id": "P0500-T0155"
+    },
+    {
+      "approved_num": "AP0500000083",
+      "merchant_name": "세븐일레븐",
+      "merchant_regno": "549-51-27388",
+      "purchase_dtime": "20260417183603",
+      "purchase_amt": 4000.0,
+      "transaction_id": "P0500-T0175"
+    },
+    {
+      "approved_num": "AP0500000087",
+      "merchant_name": "미니스톱",
+      "merchant_regno": "580-67-89544",
+      "purchase_dtime": "20260416090732",
+      "purchase_amt": 2600.0,
+      "transaction_id": "P0500-T0179"
+    },
+    {
+      "approved_num": "AP0500000089",
+      "merchant_name": "GS25 사근동점",
+      "merchant_regno": "841-35-49995",
+      "purchase_dtime": "20260415112504",
+      "purchase_amt": 5500.0,
+      "transaction_id": "P0500-T0182"
+    },
+    {
+      "approved_num": "AP0500000076",
+      "merchant_name": "알뜰교통카드",
+      "merchant_regno": "173-77-28097",
+      "purchase_dtime": "20260415071811",
+      "purchase_amt": 14900.0,
+      "transaction_id": "P0500-T0167"
+    },
+    {
+      "approved_num": "AP0500000071",
+      "merchant_name": "사근동토익학원",
+      "merchant_regno": "208-59-80285",
+      "purchase_dtime": "20260414185014",
+      "purchase_amt": 33800.0,
+      "transaction_id": "P0500-T0156"
+    },
+    {
+      "approved_num": "AP0500000064",
+      "merchant_name": "금호동알뜰폰샵",
+      "merchant_regno": "892-20-42307",
+      "purchase_dtime": "20260414092935",
+      "purchase_amt": 20000.0,
+      "transaction_id": "P0500-T0141"
+    },
+    {
+      "approved_num": "AP0500000079",
+      "merchant_name": "성수동 마을버스",
+      "merchant_regno": "376-26-83682",
+      "purchase_dtime": "20260414072834",
+      "purchase_amt": 10300.0,
+      "transaction_id": "P0500-T0170"
+    },
+    {
+      "approved_num": "AP0500000080",
+      "merchant_name": "행당동 마을버스",
+      "merchant_regno": "585-79-80191",
+      "purchase_dtime": "20260413185621",
+      "purchase_amt": 4200.0,
+      "transaction_id": "P0500-T0172"
+    },
+    {
+      "approved_num": "AP0500000091",
+      "merchant_name": "마장동약국",
+      "merchant_regno": "699-61-18599",
+      "purchase_dtime": "20260413102450",
+      "purchase_amt": 204767.0,
+      "transaction_id": "P0500-T0187"
+    },
+    {
+      "approved_num": "AP0500000067",
+      "merchant_name": "사근동토익학원",
+      "merchant_regno": "208-59-80285",
+      "purchase_dtime": "20260412192942",
+      "purchase_amt": 31300.0,
+      "transaction_id": "P0500-T0150"
+    },
+    {
+      "approved_num": "AP0500000090",
+      "merchant_name": "GS25 성수동점",
+      "merchant_regno": "829-45-48333",
+      "purchase_dtime": "20260410193703",
+      "purchase_amt": 5000.0,
+      "transaction_id": "P0500-T0185"
+    },
+    {
+      "approved_num": "AP0500000085",
+      "merchant_name": "GS25 금호동점",
+      "merchant_regno": "893-31-26799",
+      "purchase_dtime": "20260410151516",
+      "purchase_amt": 5200.0,
+      "transaction_id": "P0500-T0177"
+    },
+    {
+      "approved_num": "AP0500000072",
+      "merchant_name": "레일카드",
+      "merchant_regno": "410-77-58700",
+      "purchase_dtime": "20260410095426",
+      "purchase_amt": 8600.0,
+      "transaction_id": "P0500-T0158"
+    },
+    {
+      "approved_num": "AP0500000086",
+      "merchant_name": "GS25 사근동점",
+      "merchant_regno": "841-35-49995",
+      "purchase_dtime": "20260406165316",
+      "purchase_amt": 4200.0,
+      "transaction_id": "P0500-T0178"
+    },
+    {
+      "approved_num": "AP0500000077",
+      "merchant_name": "코레일톡",
+      "merchant_regno": "131-37-61017",
+      "purchase_dtime": "20260404230623",
+      "purchase_amt": 7200.0,
+      "transaction_id": "P0500-T0168"
+    },
+    {
+      "approved_num": "AP0500000039",
+      "merchant_name": "국수나무",
+      "merchant_regno": "259-55-74504",
+      "purchase_dtime": "20260331203833",
+      "purchase_amt": 1800.0,
+      "transaction_id": "P0500-T0085"
+    },
+    {
+      "approved_num": "AP0500000047",
+      "merchant_name": "마장동버거배달",
+      "merchant_regno": "339-89-60110",
+      "purchase_dtime": "20260330185438",
+      "purchase_amt": 2700.0,
+      "transaction_id": "P0500-T0105"
+    },
+    {
+      "approved_num": "AP0500000059",
+      "merchant_name": "CU 응봉동점",
+      "merchant_regno": "148-62-44649",
+      "purchase_dtime": "20260330182831",
+      "purchase_amt": 1000.0,
+      "transaction_id": "P0500-T0126"
+    },
+    {
+      "approved_num": "AP0500000046",
+      "merchant_name": "왕십리족발보쌈배달",
+      "merchant_regno": "691-48-73860",
+      "purchase_dtime": "20260330122635",
+      "purchase_amt": 2200.0,
+      "transaction_id": "P0500-T0102"
+    },
+    {
+      "approved_num": "AP0500000048",
+      "merchant_name": "배민스토어",
+      "merchant_regno": "134-37-12771",
+      "purchase_dtime": "20260330092553",
+      "purchase_amt": 1798.0,
+      "transaction_id": "P0500-T0107"
+    },
+    {
+      "approved_num": "AP0500000051",
+      "merchant_name": "옥수동입시학원",
+      "merchant_regno": "508-56-84677",
+      "purchase_dtime": "20260328203542",
+      "purchase_amt": 30000.0,
+      "transaction_id": "P0500-T0112"
+    },
+    {
+      "approved_num": "AP0500000052",
+      "merchant_name": "옥수동코딩학원",
+      "merchant_regno": "215-15-63978",
+      "purchase_dtime": "20260327225000",
+      "purchase_amt": 26200.0,
+      "transaction_id": "P0500-T0113"
+    },
+    {
+      "approved_num": "AP0500000049",
+      "merchant_name": "삼송빵집",
+      "merchant_regno": "459-15-12858",
+      "purchase_dtime": "20260325180514",
+      "purchase_amt": 1614.0,
+      "transaction_id": "P0500-T0108"
+    },
+    {
+      "approved_num": "AP0500000043",
+      "merchant_name": "사근동감자탕",
+      "merchant_regno": "882-87-36152",
+      "purchase_dtime": "20260324093804",
+      "purchase_amt": 2068.0,
+      "transaction_id": "P0500-T0096"
+    },
+    {
+      "approved_num": "AP0500000062",
+      "merchant_name": "CU 마장동점",
+      "merchant_regno": "478-86-41106",
+      "purchase_dtime": "20260323182325",
+      "purchase_amt": 600.0,
+      "transaction_id": "P0500-T0130"
+    },
+    {
+      "approved_num": "AP0500000057",
+      "merchant_name": "GS25 행당동점",
+      "merchant_regno": "316-18-57832",
+      "purchase_dtime": "20260320200306",
+      "purchase_amt": 1800.0,
+      "transaction_id": "P0500-T0124"
+    },
+    {
+      "approved_num": "AP0500000042",
+      "merchant_name": "행당동보쌈",
+      "merchant_regno": "190-68-63791",
+      "purchase_dtime": "20260320094207",
+      "purchase_amt": 1500.0,
+      "transaction_id": "P0500-T0089"
+    },
+    {
+      "approved_num": "AP0500000056",
+      "merchant_name": "세븐일레븐",
+      "merchant_regno": "549-51-27388",
+      "purchase_dtime": "20260318143356",
+      "purchase_amt": 800.0,
+      "transaction_id": "P0500-T0122"
+    },
+    {
+      "approved_num": "AP0500000060",
+      "merchant_name": "GS25 옥수동점",
+      "merchant_regno": "127-82-12771",
+      "purchase_dtime": "20260317141120",
+      "purchase_amt": 1700.0,
+      "transaction_id": "P0500-T0128"
+    },
+    {
+      "approved_num": "AP0500000050",
+      "merchant_name": "행당동미술학원",
+      "merchant_regno": "793-17-67284",
+      "purchase_dtime": "20260317092652",
+      "purchase_amt": 54400.0,
+      "transaction_id": "P0500-T0110"
+    },
+    {
+      "approved_num": "AP0500000038",
+      "merchant_name": "금호동알뜰폰샵",
+      "merchant_regno": "892-20-42307",
+      "purchase_dtime": "20260314161443",
+      "purchase_amt": 20000.0,
+      "transaction_id": "P0500-T0077"
+    },
+    {
+      "approved_num": "AP0500000054",
+      "merchant_name": "해커스",
+      "merchant_regno": "711-40-87277",
+      "purchase_dtime": "20260312143157",
+      "purchase_amt": 65400.0,
+      "transaction_id": "P0500-T0117"
+    },
+    {
+      "approved_num": "AP0500000061",
+      "merchant_name": "미니스톱",
+      "merchant_regno": "580-67-89544",
+      "purchase_dtime": "20260311211849",
+      "purchase_amt": 2200.0,
+      "transaction_id": "P0500-T0129"
+    },
+    {
+      "approved_num": "AP0500000053",
+      "merchant_name": "알라딘",
+      "merchant_regno": "182-56-23421",
+      "purchase_dtime": "20260308170120",
+      "purchase_amt": 12700.0,
+      "transaction_id": "P0500-T0114"
+    },
+    {
+      "approved_num": "AP0500000044",
+      "merchant_name": "투썸플레이스",
+      "merchant_regno": "237-75-82564",
+      "purchase_dtime": "20260308110710",
+      "purchase_amt": 3100.0,
+      "transaction_id": "P0500-T0098"
+    },
+    {
+      "approved_num": "AP0500000063",
+      "merchant_name": "GS25 응봉동점",
+      "merchant_regno": "197-58-28099",
+      "purchase_dtime": "20260307180510",
+      "purchase_amt": 700.0,
+      "transaction_id": "P0500-T0131"
+    },
+    {
+      "approved_num": "AP0500000041",
+      "merchant_name": "사근동감자탕",
+      "merchant_regno": "882-87-36152",
+      "purchase_dtime": "20260306214652",
+      "purchase_amt": 1600.0,
+      "transaction_id": "P0500-T0088"
+    },
+    {
+      "approved_num": "AP0500000058",
+      "merchant_name": "GS25 응봉동점",
+      "merchant_regno": "197-58-28099",
+      "purchase_dtime": "20260306154527",
+      "purchase_amt": 500.0,
+      "transaction_id": "P0500-T0125"
+    },
+    {
+      "approved_num": "AP0500000055",
+      "merchant_name": "GS25 왕십리점",
+      "merchant_regno": "471-40-22151",
+      "purchase_dtime": "20260305233012",
+      "purchase_amt": 500.0,
+      "transaction_id": "P0500-T0120"
+    },
+    {
+      "approved_num": "AP0500000040",
+      "merchant_name": "마장동설렁탕",
+      "merchant_regno": "815-77-49131",
+      "purchase_dtime": "20260303195745",
+      "purchase_amt": 1500.0,
+      "transaction_id": "P0500-T0086"
+    },
+    {
+      "approved_num": "AP0500000045",
+      "merchant_name": "왕십리카페",
+      "merchant_regno": "116-35-63355",
+      "purchase_dtime": "20260303124244",
+      "purchase_amt": 670.0,
+      "transaction_id": "P0500-T0100"
+    },
+    {
+      "approved_num": "AP0500000028",
+      "merchant_name": "무신사뷰티",
+      "merchant_regno": "349-22-75126",
+      "purchase_dtime": "20260227212107",
+      "purchase_amt": 37800.0,
+      "transaction_id": "P0500-T0055"
+    },
+    {
+      "approved_num": "AP0500000024",
+      "merchant_name": "성수동영어학원",
+      "merchant_regno": "568-54-39636",
+      "purchase_dtime": "20260227113709",
+      "purchase_amt": 56900.0,
+      "transaction_id": "P0500-T0050"
+    },
+    {
+      "approved_num": "AP0500000032",
+      "merchant_name": "AK몰",
+      "merchant_regno": "894-77-26738",
+      "purchase_dtime": "20260226205730",
+      "purchase_amt": 178300.0,
+      "transaction_id": "P0500-T0063"
+    },
+    {
+      "approved_num": "AP0500000023",
+      "merchant_name": "무신사 스토어",
+      "merchant_regno": "570-31-31328",
+      "purchase_dtime": "20260223182816",
+      "purchase_amt": 22000.0,
+      "transaction_id": "P0500-T0049"
+    },
+    {
+      "approved_num": "AP0500000031",
+      "merchant_name": "현대Hmall",
+      "merchant_regno": "626-50-15702",
+      "purchase_dtime": "20260222214206",
+      "purchase_amt": 67600.0,
+      "transaction_id": "P0500-T0062"
+    },
+    {
+      "approved_num": "AP0500000030",
+      "merchant_name": "롯데닷컴",
+      "merchant_regno": "638-18-24810",
+      "purchase_dtime": "20260222210007",
+      "purchase_amt": 174700.0,
+      "transaction_id": "P0500-T0058"
+    },
+    {
+      "approved_num": "AP0500000036",
+      "merchant_name": "이마트24",
+      "merchant_regno": "517-12-53724",
+      "purchase_dtime": "20260221134010",
+      "purchase_amt": 4800.0,
+      "transaction_id": "P0500-T0068"
+    },
+    {
+      "approved_num": "AP0500000029",
+      "merchant_name": "W컨셉",
+      "merchant_regno": "406-30-72731",
+      "purchase_dtime": "20260219121151",
+      "purchase_amt": 146000.0,
+      "transaction_id": "P0500-T0057"
+    },
+    {
+      "approved_num": "AP0500000034",
+      "merchant_name": "CU 행당동점",
+      "merchant_regno": "186-10-40714",
+      "purchase_dtime": "20260218135130",
+      "purchase_amt": 4100.0,
+      "transaction_id": "P0500-T0065"
+    },
+    {
+      "approved_num": "AP0500000033",
+      "merchant_name": "지그재그",
+      "merchant_regno": "205-13-56161",
+      "purchase_dtime": "20260216122007",
+      "purchase_amt": 119042.0,
+      "transaction_id": "P0500-T0064"
+    },
+    {
+      "approved_num": "AP0500000020",
+      "merchant_name": "금호동알뜰폰샵",
+      "merchant_regno": "892-20-42307",
+      "purchase_dtime": "20260214191538",
+      "purchase_amt": 20000.0,
+      "transaction_id": "P0500-T0040"
+    },
+    {
+      "approved_num": "AP0500000021",
+      "merchant_name": "아리따움",
+      "merchant_regno": "798-29-70730",
+      "purchase_dtime": "20260213131258",
+      "purchase_amt": 27800.0,
+      "transaction_id": "P0500-T0047"
+    },
+    {
+      "approved_num": "AP0500000027",
+      "merchant_name": "클리오",
+      "merchant_regno": "798-52-16392",
+      "purchase_dtime": "20260212090505",
+      "purchase_amt": 20000.0,
+      "transaction_id": "P0500-T0053"
+    },
+    {
+      "approved_num": "AP0500000025",
+      "merchant_name": "메가스터디",
+      "merchant_regno": "778-26-67159",
+      "purchase_dtime": "20260210193656",
+      "purchase_amt": 39600.0,
+      "transaction_id": "P0500-T0051"
+    },
+    {
+      "approved_num": "AP0500000022",
+      "merchant_name": "왕십리 독립서점",
+      "merchant_regno": "549-62-65296",
+      "purchase_dtime": "20260210153903",
+      "purchase_amt": 18300.0,
+      "transaction_id": "P0500-T0048"
+    },
+    {
+      "approved_num": "AP0500000026",
+      "merchant_name": "행당동미술학원",
+      "merchant_regno": "793-17-67284",
+      "purchase_dtime": "20260208150758",
+      "purchase_amt": 50600.0,
+      "transaction_id": "P0500-T0052"
+    },
+    {
+      "approved_num": "AP0500000035",
+      "merchant_name": "미니스톱",
+      "merchant_regno": "580-67-89544",
+      "purchase_dtime": "20260207140017",
+      "purchase_amt": 3100.0,
+      "transaction_id": "P0500-T0066"
+    },
+    {
+      "approved_num": "AP0500000037",
+      "merchant_name": "GS25",
+      "merchant_regno": "130-14-54125",
+      "purchase_dtime": "20260205180142",
+      "purchase_amt": 4200.0,
+      "transaction_id": "P0500-T0069"
+    },
+    {
+      "approved_num": "AP0500000003",
+      "merchant_name": "스피킹맥스",
+      "merchant_regno": "124-70-37386",
+      "purchase_dtime": "20260131194612",
+      "purchase_amt": 38400.0,
+      "transaction_id": "P0500-T0014"
+    },
+    {
+      "approved_num": "AP0500000007",
+      "merchant_name": "나이키",
+      "merchant_regno": "663-56-48197",
+      "purchase_dtime": "20260127130332",
+      "purchase_amt": 43300.0,
+      "transaction_id": "P0500-T0019"
+    },
+    {
+      "approved_num": "AP0500000019",
+      "merchant_name": "성수동갤러리",
+      "merchant_regno": "726-65-12878",
+      "purchase_dtime": "20260126195132",
+      "purchase_amt": 9985.0,
+      "transaction_id": "P0500-T0034"
+    },
+    {
+      "approved_num": "AP0500000011",
+      "merchant_name": "CU 금호동점",
+      "merchant_regno": "380-38-65529",
+      "purchase_dtime": "20260125140040",
+      "purchase_amt": 1800.0,
+      "transaction_id": "P0500-T0023"
+    },
+    {
+      "approved_num": "AP0500000006",
+      "merchant_name": "패스트캠퍼스",
+      "merchant_regno": "574-54-19882",
+      "purchase_dtime": "20260124190807",
+      "purchase_amt": 97400.0,
+      "transaction_id": "P0500-T0018"
+    },
+    {
+      "approved_num": "AP0500000018",
+      "merchant_name": "미니스톱",
+      "merchant_regno": "580-67-89544",
+      "purchase_dtime": "20260124125037",
+      "purchase_amt": 738.0,
+      "transaction_id": "P0500-T0032"
+    },
+    {
+      "approved_num": "AP0500000012",
+      "merchant_name": "CU 왕십리점",
+      "merchant_regno": "144-73-33880",
+      "purchase_dtime": "20260123143746",
+      "purchase_amt": 1800.0,
+      "transaction_id": "P0500-T0024"
+    },
+    {
+      "approved_num": "AP0500000005",
+      "merchant_name": "이투스",
+      "merchant_regno": "175-89-62067",
+      "purchase_dtime": "20260120214440",
+      "purchase_amt": 20900.0,
+      "transaction_id": "P0500-T0017"
+    },
+    {
+      "approved_num": "AP0500000017",
+      "merchant_name": "미니스톱",
+      "merchant_regno": "580-67-89544",
+      "purchase_dtime": "20260118183621",
+      "purchase_amt": 2100.0,
+      "transaction_id": "P0500-T0031"
+    },
+    {
+      "approved_num": "AP0500000015",
+      "merchant_name": "GS25 옥수동점",
+      "merchant_regno": "127-82-12771",
+      "purchase_dtime": "20260114145330",
+      "purchase_amt": 2600.0,
+      "transaction_id": "P0500-T0029"
+    },
+    {
+      "approved_num": "AP0500000001",
+      "merchant_name": "금호동알뜰폰샵",
+      "merchant_regno": "892-20-42307",
+      "purchase_dtime": "20260114133107",
+      "purchase_amt": 20000.0,
+      "transaction_id": "P0500-T0005"
+    },
+    {
+      "approved_num": "AP0500000010",
+      "merchant_name": "GS25",
+      "merchant_regno": "130-14-54125",
+      "purchase_dtime": "20260113142912",
+      "purchase_amt": 800.0,
+      "transaction_id": "P0500-T0022"
+    },
+    {
+      "approved_num": "AP0500000004",
+      "merchant_name": "왕십리 독립서점",
+      "merchant_regno": "549-62-65296",
+      "purchase_dtime": "20260111223618",
+      "purchase_amt": 19200.0,
+      "transaction_id": "P0500-T0015"
+    },
+    {
+      "approved_num": "AP0500000008",
+      "merchant_name": "성수동피아노학원",
+      "merchant_regno": "227-62-36040",
+      "purchase_dtime": "20260111191821",
+      "purchase_amt": 94100.0,
+      "transaction_id": "P0500-T0020"
+    },
+    {
+      "approved_num": "AP0500000013",
+      "merchant_name": "GS25 마장동점",
+      "merchant_regno": "176-66-17144",
+      "purchase_dtime": "20260110153340",
+      "purchase_amt": 1700.0,
+      "transaction_id": "P0500-T0025"
+    },
+    {
+      "approved_num": "AP0500000002",
+      "merchant_name": "사근동뷰티샵",
+      "merchant_regno": "786-62-37006",
+      "purchase_dtime": "20260107192425",
+      "purchase_amt": 21400.0,
+      "transaction_id": "P0500-T0012"
+    },
+    {
+      "approved_num": "AP0500000016",
+      "merchant_name": "GS25",
+      "merchant_regno": "130-14-54125",
+      "purchase_dtime": "20260105194042",
+      "purchase_amt": 2400.0,
+      "transaction_id": "P0500-T0030"
+    },
+    {
+      "approved_num": "AP0500000009",
+      "merchant_name": "CU 금호동점",
+      "merchant_regno": "380-38-65529",
+      "purchase_dtime": "20260105125820",
+      "purchase_amt": 2000.0,
+      "transaction_id": "P0500-T0021"
+    },
+    {
+      "approved_num": "AP0500000014",
+      "merchant_name": "GS25 금호동점",
+      "merchant_regno": "893-31-26799",
+      "purchase_dtime": "20260103140226",
+      "purchase_amt": 2400.0,
+      "transaction_id": "P0500-T0028"
+    }
+  ]
+}

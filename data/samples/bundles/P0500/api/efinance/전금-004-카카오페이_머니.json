@@ -1,0 +1,87 @@
+{
+  "x-api-tran-id": "P0500-전금-004-P0500-WALLET-KAKAO",
+  "rsp_code": "00000",
+  "rsp_msg": "SUCCESS",
+  "next_page": null,
+  "trans_cnt": 6,
+  "trans_list": [
+    {
+      "trans_type": "04",
+      "trans_num": "EP0500카00019",
+      "trans_dtime": "20260706161137",
+      "trans_no": "WP050000004",
+      "currency_code": "KRW",
+      "trans_amt": -49000.0,
+      "trans_org_code": "06000001",
+      "trans_memo": "머니 결제",
+      "merchant_name": "탈잉",
+      "trans_title": "학원/강의 결제",
+      "trans_category": "교육/학습"
+    },
+    {
+      "trans_type": "04",
+      "trans_num": "EP0500카00022",
+      "trans_dtime": "20260703192300",
+      "trans_no": "WP050000005",
+      "currency_code": "KRW",
+      "trans_amt": -5900.0,
+      "trans_org_code": "06000001",
+      "trans_memo": "머니 결제",
+      "merchant_name": "K-패스",
+      "trans_title": "대중교통 결제",
+      "trans_category": "교통"
+    },
+    {
+      "trans_type": "04",
+      "trans_num": "EP0500카00026",
+      "trans_dtime": "20260702192210",
+      "trans_no": "WP050000006",
+      "currency_code": "KRW",
+      "trans_amt": -6500.0,
+      "trans_org_code": "06000001",
+      "trans_memo": "머니 결제",
+      "merchant_name": "기후동행카드",
+      "trans_title": "대중교통 결제",
+      "trans_category": "교통"
+    },
+    {
+      "trans_type": "04",
+      "trans_num": "EP0500카00012",
+      "trans_dtime": "20260620212716",
+      "trans_no": "WP050000002",
+      "currency_code": "KRW",
+      "trans_amt": -1600.0,
+      "trans_org_code": "06000001",
+      "trans_memo": "머니 결제",
+      "merchant_name": "국수나무",
+      "trans_title": "한식 결제",
+      "trans_category": "식비"
+    },
+    {
+      "trans_type": "04",
+      "trans_num": "EP0500카00015",
+      "trans_dtime": "20260615215727",
+      "trans_no": "WP050000003",
+      "currency_code": "KRW",
+      "trans_amt": -17300.0,
+      "trans_org_code": "06000001",
+      "trans_memo": "머니 결제",
+      "merchant_name": "이마트",
+      "trans_title": "마트 결제",
+      "trans_category": "생활"
+    },
+    {
+      "trans_type": "04",
+      "trans_num": "EP0500카00005",
+      "trans_dtime": "20260329202927",
+      "trans_no": "WP050000001",
+      "currency_code": "KRW",
+      "trans_amt": -600.0,
+      "trans_org_code": "06000001",
+      "trans_memo": "머니 결제",
+      "merchant_name": "성수동카페",
+      "trans_title": "커피/음료 결제",
+      "trans_category": "카페/간식"
+    }
+  ]
+}

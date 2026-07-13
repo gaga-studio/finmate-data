@@ -1,0 +1,45 @@
+{
+  "persona_id": "P0500",
+  "synthetic_name": "가상청년 P0500",
+  "age": 26,
+  "birth_year": 2000,
+  "archetype": "취준·지원",
+  "cohort": "20s",
+  "job": "고시/공무원 준비생",
+  "region": "서울 성동구",
+  "monthly_income_krw": 600000,
+  "income_band": "150만원 미만",
+  "income_regularity": "불규칙",
+  "income_components": {
+    "allowance_range": [
+      200000,
+      600000
+    ],
+    "parttime_range": [
+      200000,
+      700000
+    ],
+    "parttime_prob": 0.45
+  },
+  "target_monthly_spend_krw": 660000,
+  "target_saving_rate": 0.006,
+  "target_investment_rate": 0.0,
+  "invest_participation": false,
+  "risk_score": 2,
+  "risk_attitude": "안정추구형",
+  "household_type": "1인가구",
+  "household_size": 1,
+  "lifestyle_tags": [
+    "배달선호",
+    "절약"
+  ],
+  "financial_goal": "자격증 시험비",
+  "money_worry": "불확실한 미래",
+  "dependents": "없음",
+  "target_ledger_rows": 9,
+  "joined_at": "2026-03-29",
+  "data_month": "2026-07",
+  "data_range": "2026-01~2026-07",
+  "demo_date": "2026-07-13",
+  "is_synthetic": true
+}

@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-07-13T09:45:36.856930+00:00",
+  "persona_count": 2000,
+  "overall_status": "PASS",
+  "hard_gates": {
+    "coverage_check": "PASS",
+    "balance_continuity": "PASS",
+    "recurring_persistence": "PASS",
+    "k_anonymity": "PASS",
+    "showcase_check": "PASS"
+  },
+  "ks_check_status": "WARN"
+}

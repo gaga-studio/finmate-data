@@ -1,0 +1,75 @@
+{
+  "x-api-tran-id": "P1500-은행-004-P1500-BANK-HOUSING",
+  "rsp_code": "00000",
+  "rsp_msg": "SUCCESS",
+  "next_page": null,
+  "trans_cnt": 6,
+  "trans_list": [
+    {
+      "trans_dtime": "20260625100541",
+      "trans_no": "BP150000006",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 10000.0,
+      "balance_amt": 157009.512,
+      "paid_in_cnt": null,
+      "trans_memo": "우리은행 청년 우대형 주택청약종합저축"
+    },
+    {
+      "trans_dtime": "20260525193222",
+      "trans_no": "BP150000005",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 10000.0,
+      "balance_amt": 147009.512,
+      "paid_in_cnt": null,
+      "trans_memo": "우리은행 청년 우대형 주택청약종합저축"
+    },
+    {
+      "trans_dtime": "20260425183734",
+      "trans_no": "BP150000004",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 10000.0,
+      "balance_amt": 137009.512,
+      "paid_in_cnt": null,
+      "trans_memo": "우리은행 청년 우대형 주택청약종합저축"
+    },
+    {
+      "trans_dtime": "20260325141024",
+      "trans_no": "BP150000003",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 10000.0,
+      "balance_amt": 127009.512,
+      "paid_in_cnt": null,
+      "trans_memo": "우리은행 청년 우대형 주택청약종합저축"
+    },
+    {
+      "trans_dtime": "20260225112911",
+      "trans_no": "BP150000002",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 10000.0,
+      "balance_amt": 117009.512,
+      "paid_in_cnt": null,
+      "trans_memo": "우리은행 청년 우대형 주택청약종합저축"
+    },
+    {
+      "trans_dtime": "20260125190213",
+      "trans_no": "BP150000001",
+      "trans_type": "03",
+      "trans_class": "내계좌이체",
+      "currency_code": "KRW",
+      "trans_amt": 10000.0,
+      "balance_amt": 107009.512,
+      "paid_in_cnt": null,
+      "trans_memo": "우리은행 청년 우대형 주택청약종합저축"
+    }
+  ]
+}

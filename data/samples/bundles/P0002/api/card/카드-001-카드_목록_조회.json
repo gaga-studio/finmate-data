@@ -1,0 +1,18 @@
+{
+  "x-api-tran-id": "P0002-카드-001",
+  "rsp_code": "00000",
+  "rsp_msg": "SUCCESS",
+  "search_timestamp": "20260713235900",
+  "next_page": null,
+  "card_cnt": 1,
+  "card_list": [
+    {
+      "card_id": "P0002-CARD-01",
+      "card_num": "96507-****-****-5389",
+      "is_consent": true,
+      "card_name": "프렌즈 체크카드",
+      "card_member": "1",
+      "card_type": "02"
+    }
+  ]
+}

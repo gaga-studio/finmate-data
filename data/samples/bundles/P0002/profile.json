@@ -1,0 +1,45 @@
+{
+  "persona_id": "P0002",
+  "synthetic_name": "가상청년 P0002",
+  "age": 24,
+  "birth_year": 2002,
+  "archetype": "대학생/알바",
+  "cohort": "20s",
+  "job": "대학생",
+  "region": "서울 마포구",
+  "monthly_income_krw": 1010000,
+  "income_band": "150만원 미만",
+  "income_regularity": "불규칙",
+  "income_components": {
+    "allowance_range": [
+      300000,
+      700000
+    ],
+    "parttime_range": [
+      300000,
+      900000
+    ],
+    "parttime_prob": 0.85
+  },
+  "target_monthly_spend_krw": 820000,
+  "target_saving_rate": 0.098,
+  "target_investment_rate": 0.0,
+  "invest_participation": false,
+  "risk_score": 2,
+  "risk_attitude": "안정추구형",
+  "household_type": "쉐어하우스",
+  "household_size": 3,
+  "lifestyle_tags": [
+    "간편결제선호",
+    "무지출챌린지"
+  ],
+  "financial_goal": "여행자금",
+  "money_worry": "용돈 부족",
+  "dependents": "없음",
+  "target_ledger_rows": 15,
+  "joined_at": "2026-02-02",
+  "data_month": "2026-07",
+  "data_range": "2026-01~2026-07",
+  "demo_date": "2026-07-13",
+  "is_synthetic": true
+}

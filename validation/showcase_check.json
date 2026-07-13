@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "n_items": 8,
+  "n_pass": 8,
+  "items": [
+    {
+      "name": "① 대학생/알바 21세, joined_at=DEMO_DATE, 투자계좌 없음",
+      "status": "PASS",
+      "detail": "age=21, joined_at=2026-07-13, invest=False"
+    },
+    {
+      "name": "② 친구 정확히 12명(P0002~P0013)",
+      "status": "PASS",
+      "detail": "friends=['P0002', 'P0003', 'P0004', 'P0005', 'P0006', 'P0007', 'P0008', 'P0009', 'P0010', 'P0011', 'P0012', 'P0013']"
+    },
+    {
+      "name": "③ 친구 중 8명 이상 오늘 퀘스트 완료 이력",
+      "status": "PASS",
+      "detail": "n=11"
+    },
+    {
+      "name": "④ 메인퀘 미설정 상태(active_goals.status='none')",
+      "status": "PASS",
+      "detail": "status=none"
+    },
+    {
+      "name": "⑤ '자금 모으기' 템플릿(GOAL-SAVE-LUMP) 존재(온보딩 시연용, 미활성 상태로만 확보)",
+      "status": "PASS",
+      "detail": "found=1"
+    },
+    {
+      "name": "⑥ 친구 그룹 인기장비 1위 = 하나은행 상품(k>=10 게이트 통과)",
+      "status": "PASS",
+      "detail": "top=하나은행 자유적금, locked=False"
+    },
+    {
+      "name": "⑦ '자금 모으기' 달성 익명 모험가 후보 ≥3명(매칭도 높은 동일 아키타입/코호트)",
+      "status": "PASS",
+      "detail": "match_count=311, total_lump_achievers=393"
+    },
+    {
+      "name": "⑧ routine_summaries는 절대 금액 없이 비율/빈도/유지기간만 노출",
+      "status": "PASS",
+      "detail": "columns=['persona_id', 'routine', 'frequency', 'ratio_pct', 'maintained_months']"
+    }
+  ]
+}

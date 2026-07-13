@@ -1,0 +1,99 @@
+{
+  "generated_at": "2026-07-13T05:24:43+0000",
+  "purpose": "columns_spec.json에 정의된 컬럼 스펙을 기준으로 20대/30대 코호트별 분위수를 산출",
+  "columns_spec": "inputs/quantiles/columns_spec.json",
+  "sentinel_handling": {
+    "excluded_columns_05": [
+      "연체잔액_CA_해외_B0M",
+      "연체잔액_RV일시불_해외_B0M",
+      "연체잔액_일시불_해외_B0M",
+      "연체잔액_할부_해외_B0M",
+      "연체일자_B0M"
+    ],
+    "excluded_reason": {
+      "연체잔액_CA_해외_B0M": "상수(전량 0, 단일파일 프로파일링 실측)",
+      "연체잔액_RV일시불_해외_B0M": "상수(전량 0)",
+      "연체잔액_일시불_해외_B0M": "상수(전량 0)",
+      "연체잔액_할부_해외_B0M": "상수(전량 0)",
+      "연체일자_B0M": "날짜필드(YYYYMMDD)이며 99.57% 결측, 분위수 대상 아님"
+    },
+    "sentinel_values_excluded_from_05_stats": [
+      -99999999,
+      -9999
+    ],
+    "table03_sentinel_handling": "03은 프로파일링 결과 sentinel 미발견(이용금액류는 0이 정상적 무지출 값) — sentinel 필터 미적용"
+  },
+  "cpi_adjustment": {
+    "applied_in_input": true,
+    "factor": 1.1997,
+    "note": "입력 CSV(2. 20대_추출_물가반영, 3. 30대_추출_물가반영)에 이미 ×1.1997 적용됨. 본 스크립트는 추가 반영하지 않음 — 산출된 분위수 값 자체가 2026 물가 기준."
+  },
+  "inputs": {
+    "20s": {
+      "dir": "outputs/extracted/20s (01_extract_cohort.py --cohort 20s 산출물)",
+      "months": [
+        "201807",
+        "201808",
+        "201809",
+        "201810",
+        "201811",
+        "201812"
+      ],
+      "tables": {
+        "03_승인매출": {
+          "n_columns": 21,
+          "rows_loaded": 1440606,
+          "elapsed_sec": 15.9
+        },
+        "05_잔액정보": {
+          "n_columns": 76,
+          "rows_loaded": 1440606,
+          "elapsed_sec": 14.0
+        }
+      }
+    },
+    "30s": {
+      "dir": "outputs/extracted/30s (01_extract_cohort.py --cohort 30s 산출물)",
+      "months": [
+        "201807",
+        "201808",
+        "201809",
+        "201810",
+        "201811",
+        "201812"
+      ],
+      "tables": {
+        "03_승인매출": {
+          "n_columns": 21,
+          "rows_loaded": 4437246,
+          "elapsed_sec": 24.6
+        },
+        "05_잔액정보": {
+          "n_columns": 76,
+          "rows_loaded": 4437246,
+          "elapsed_sec": 20.9
+        }
+      }
+    }
+  },
+  "quantile_method": "numpy.quantile (exact linear interpolation), cohort x table x column 풀링된 6개월치 값 기준",
+  "dense_grid": {
+    "q_min": 0.001,
+    "q_max": 0.999,
+    "step": 0.001,
+    "n_points": 999,
+    "basis": "전체 정제된 분포(0/음수 포함, 양수부만이 아님)"
+  },
+  "distribution_fit": {
+    "scipy_available": true,
+    "scipy_version": "1.18.0",
+    "method": "lognorm/gamma, floc=0, KS statistic",
+    "fit_sample_max": 200000,
+    "fit_sample_seed": 42
+  },
+  "row_counts": {
+    "expected": 194,
+    "cohorts": 2,
+    "tables_columns": 97
+  }
+}
