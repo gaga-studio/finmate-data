@@ -1533,13 +1533,21 @@ def build_friend_group_stats(edges: set[tuple[str, str]], stats_df: pd.DataFrame
         if k < k_gate:
             rows.append({
                 "persona_id": pid, "friend_count": k, "locked": True,
+                "scored_friend_count": None,
                 "avg_defense_score": None, "avg_saving_score": None, "avg_invest_score": None,
                 "top_savings_product": None, "top_savings_product_share": None,
             })
             continue
-        defense_vals = [float(stats_latest.loc[f]["defense_score"]) for f in friends if f in stats_latest.index and stats_latest.loc[f]["defense_score"] is not None]
-        saving_vals = [float(stats_latest.loc[f]["saving_score"]) for f in friends if f in stats_latest.index and stats_latest.loc[f]["saving_score"] is not None]
-        invest_vals = [float(stats_latest.loc[f]["invest_score"]) for f in friends if f in stats_latest.index]
+        # NaN 가드: stats의 스코어는 여윳돈<=0인 달에 None(→float64 컬럼에서 NaN)이 된다.
+        # `is not None`은 NaN을 걸러내지 못하므로(NaN is not None == True) 반드시 pd.notna로 판정한다.
+        # 한 명이라도 NaN이 섞이면 np.mean이 NaN이 되어 그룹 통계 전체가 오염된다.
+        def scored(col: str) -> list[float]:
+            return [float(stats_latest.loc[f][col]) for f in friends
+                    if f in stats_latest.index and pd.notna(stats_latest.loc[f][col])]
+
+        defense_vals = scored("defense_score")
+        saving_vals = scored("saving_score")
+        invest_vals = scored("invest_score")
         products = [manifests.get(f, {}).get("savings_product") for f in friends if manifests.get(f, {}).get("savings_product")]
         top_product, top_share = None, None
         if products:
@@ -1548,6 +1556,8 @@ def build_friend_group_stats(edges: set[tuple[str, str]], stats_df: pd.DataFrame
             top_share = round(float(counts.iloc[0]) / len(products), 3)
         rows.append({
             "persona_id": pid, "friend_count": k, "locked": False,
+            # 스코어가 정의된 친구 수(여윳돈<=0이라 스탯이 없는 친구는 평균에서 제외된다)
+            "scored_friend_count": len(defense_vals),
             "avg_defense_score": round(float(np.mean(defense_vals)), 1) if defense_vals else None,
             "avg_saving_score": round(float(np.mean(saving_vals)), 1) if saving_vals else None,
             "avg_invest_score": round(float(np.mean(invest_vals)), 1) if invest_vals else None,

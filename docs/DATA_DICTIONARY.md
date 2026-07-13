@@ -70,7 +70,7 @@ print(df.dtypes)
 | `features` | 군집용 행동 피처 벡터 + `cluster_id` |
 | `cluster_profiles` | 군집 10개: 크기(138~332명), 평균 스탯, 자동 생성 특성 라벨 |
 | `friendships` | 친구 그래프 (14,020엣지, 평균 차수 14) |
-| `friend_group_stats` | 유저별 친구 그룹 집계: 스탯 평균, 상품 사용률(실명) — **k≥10 미달 시 잠금** |
+| `friend_group_stats` | 유저별 친구 그룹 집계: 스탯 평균, 상품 사용률(실명) — **k≥10 미달 시 잠금**. `scored_friend_count`는 평균에 실제 기여한 친구 수(여윳돈≤0이라 스탯이 미정의인 친구는 제외되므로 `friend_count`보다 작을 수 있음) |
 | `feed_events` | 금액 없는 행동 피드 (완료 여부 + 스탯 변화량) |
 | `streaks` | 연속 기록 3유형: 개인 일일 / 저축 개월 / 친구 페어 |
 | `app_sessions` / `sync_events` | 앱 세션·마이데이터 동기화 로그 (가입일 이후) |

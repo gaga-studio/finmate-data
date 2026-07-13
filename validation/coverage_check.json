@@ -255,7 +255,7 @@
       "gap_id": "SCREEN-퀘스트",
       "name": "quest_log.status — 탭 4종에 대응하는 상태값",
       "status": "PASS",
-      "detail": "관측된 status={'완료', '만료', '참여가능', '진행중'}"
+      "detail": "관측된 status={'만료', '진행중', '참여가능', '완료'}"
     },
     {
       "gap_id": "SCREEN-퀘스트",
