@@ -17,7 +17,7 @@
 
 ```
 inputs/          # 생성 파이프라인의 입력 (분위수, 시세, 상품 카탈로그, 템플릿)
-pipeline/        # 01~07 단계별 생성·검증 스크립트
+pipeline/        # 01~08 단계별 생성·검증 스크립트
 data/
   samples/       # 가상 유저 번들 예시 5명 (전체 2,000명은 아래 "전체 데이터" 참조)
   l3/            # 파생 테이블 31종 (2,000명 전체, parquet)
@@ -59,6 +59,7 @@ python3 -c "import pandas as pd; print(pd.read_parquet('data/l3/metrics_monthly.
 pip install pandas pyarrow scipy scikit-learn
 python3 pipeline/05_generate.py      # L1+L2: 번들 2,000개
 python3 pipeline/06_derive_l3.py     # L3: 파생 테이블 31종
+python3 pipeline/08_segment.py       # 유사그룹 세그먼트 v2 (features.cluster_id 재계산)
 python3 pipeline/07_validate.py      # 검증 리포트
 
 # 방법 2 — Release 아카이브 다운로드 (Releases 탭)
@@ -67,13 +68,13 @@ python3 pipeline/07_validate.py      # 검증 리포트
 ## 파이프라인 개요
 
 ```
-[원천]                         [정제/입력]                  [생성]              [파생/검증]
+[원천]                         [정제/입력]                  [생성]              [세그먼트]      [검증]
 AI-Hub 금융 합성데이터  ──►  01 코호트 추출(20대/30대)
   (카드, 월 300만 명)          + 물가 보정(2018→2026)
                         ──►  02 분위수 추출(97컬럼×2코호트)──┐
 Yahoo Finance           ──►  03 실측 종가 수집(28종)     ────┤
-은행 수신상품 카탈로그    ──►  04 상품 큐레이션(35종)      ────┼──► 05 유저 생성 ──► 06 파생 계산 ──► 07 검증
-통계청 공개 통계         ──►  아키타입 소득·행태 파라미터  ────┤    (L1+L2)         (L3 31테이블)     (7종 리포트)
+은행 수신상품 카탈로그    ──►  04 상품 큐레이션(35종)      ────┼──► 05 유저 생성 ──► 06 파생 계산 ──► 08 세그먼트 v2 ──► 07 검증
+통계청 공개 통계         ──►  아키타입 소득·행태 파라미터  ────┤    (L1+L2)         (L3 31테이블)     (유사그룹 재군집)   (7종 리포트)
 설계 템플릿              ──►  목표/퀘스트/퀴즈 JSON       ────┘
 ```
 

@@ -14,13 +14,18 @@ pip install pandas pyarrow numpy scipy scikit-learn
 
 ## 빠른 재현 (권장) — 동봉된 입력에서 데이터셋 재생성
 
-저장소의 `inputs/`에 캘리브레이션 입력이 전부 포함되어 있으므로, 원천 데이터 없이 3단계로 전체를 재현합니다:
+저장소의 `inputs/`에 캘리브레이션 입력이 전부 포함되어 있으므로, 원천 데이터 없이 4단계로 전체를 재현합니다:
 
 ```bash
 python3 pipeline/05_generate.py      # L1+L2: 2,000명 번들 (~1분)
 python3 pipeline/06_derive_l3.py     # L3: 31개 파생 테이블 (~5분)
+python3 pipeline/08_segment.py       # 유사그룹 세그먼트 v2 (features.cluster_id·cluster_profiles 재계산)
 python3 pipeline/07_validate.py      # 검증 7종 + 매니페스트
 ```
+
+`08_segment.py`는 `06_derive_l3.py` 다음, `07_validate.py` 이전에 실행합니다(번호가 아니라
+의존관계 순서 — docs/PIPELINE.md §7 참고). `features.parquet`/`cluster_profiles.parquet`이
+공개본과 동일하려면 이 단계가 반드시 필요합니다.
 
 - 시드: `SEED = 20260713` (스크립트 상수)
 - 데이터 기준일: `DEMO_DATE = 2026-07-13` (환경변수로 변경 가능 — 변경 시 7월 부분월 범위가 달라져 출력도 달라집니다)
@@ -57,7 +62,7 @@ RAW117_DIR=/path/to/source python3 pipeline/04_curate_products.py   # → inputs
 
 ### 4. 생성·검증
 
-빠른 재현과 동일하게 05→06→07.
+빠른 재현과 동일하게 05→06→08→07.
 
 ## 무결성 확인
 
@@ -80,6 +85,7 @@ PY
 | 데이터 기준일 | `DEMO_DATE` 환경변수 |
 | 아키타입 구성·소득 파라미터 | `pipeline/05_generate.py`의 `ARCHETYPES_V3` |
 | 식비 분할비 등 명시 가정 | `pipeline/05_generate.py` 상수 (docs/METHODOLOGY.md ★목록) |
-| 군집 수·최소 크기 | `pipeline/06_derive_l3.py` 상수 |
+| 군집 수·최소 크기 (친구 그래프용 v1) | `pipeline/06_derive_l3.py` 상수 |
+| 군집 수·최소 크기 (화면 노출용 세그먼트 v2) | `pipeline/08_segment.py` 상수(`06_derive_l3.py`의 `CLUSTER_K_FULL`/`CLUSTER_MIN_SIZE_FULL` 재사용) |
 
 시드를 유지한 채 파라미터만 바꾸면 결정성은 그대로 유지됩니다.

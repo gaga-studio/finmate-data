@@ -141,7 +141,7 @@
       "gap_id": "G17",
       "name": "cluster_profiles — 유사그룹 프로파일",
       "status": "PASS",
-      "detail": "cluster_profiles: 10행, cols=['cluster_id', 'size', 'description', 'avg_defense_score', 'avg_saving_score', 'avg_invest_score']"
+      "detail": "cluster_profiles: 11행, cols=['cluster_id', 'size', 'description', 'avg_defense_score', 'avg_saving_score', 'avg_invest_score']"
     },
     {
       "gap_id": "G17",
@@ -153,7 +153,7 @@
       "gap_id": "G17",
       "name": "cluster_profiles — 군집당 최소 인원(SPEC §8: 2,000명 기준 100+, n=2000 기준 100+)",
       "status": "PASS",
-      "detail": "최소 군집 크기=138, 기준=100"
+      "detail": "최소 군집 크기=113, 기준=100"
     },
     {
       "gap_id": "G18",
@@ -213,7 +213,7 @@
       "gap_id": "G23",
       "name": "quest_log.source — {ai_recommend, build_follow} 두 출처 모두 존재",
       "status": "PASS",
-      "detail": "관측된 source={'build_follow', 'ai_recommend'}"
+      "detail": "관측된 source={'ai_recommend', 'build_follow'}"
     },
     {
       "gap_id": "G24",
@@ -255,7 +255,7 @@
       "gap_id": "SCREEN-퀘스트",
       "name": "quest_log.status — 탭 4종에 대응하는 상태값",
       "status": "PASS",
-      "detail": "관측된 status={'만료', '진행중', '참여가능', '완료'}"
+      "detail": "관측된 status={'진행중', '만료', '참여가능', '완료'}"
     },
     {
       "gap_id": "SCREEN-퀘스트",

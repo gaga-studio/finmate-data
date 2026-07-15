@@ -1,0 +1,28 @@
+{
+  "version": "v2",
+  "date": "2026-07-14",
+  "method": "kmeans k=12 min_size=100",
+  "features": [
+    "age",
+    "income_norm",
+    "essential_ratio",
+    "consumption_rate_c",
+    "saving_rate_c",
+    "invest_rate_c",
+    "defense_score",
+    "saving_score",
+    "invest_score",
+    "food_leisure_share",
+    "transit_share",
+    "shopping_beauty_share"
+  ],
+  "excluded": [
+    "subscription_count"
+  ],
+  "reason_excluded": "subscription_count가 {1,2} 이진값인데 z-score 후 값 2가 z≈+1.72로 튀어(분포 1495:505) 나머지 12피처와 스케일이 어긋나고, 이 하나의 이진 플래그만으로 일부 군집이 갈라지며 자동 생성 군집명도 '구독 서비스를 여러 개 쓰는 ...'으로 오염됨. 제외 시 교차 실루엣이 0.0896→0.1426으로 개선되고 군집 크기도 가장 균등해 채택 확정(docs/METHODOLOGY.md 참조).",
+  "silhouette": 0.1426,
+  "ari_vs_archetype": 0.1661,
+  "max_cluster_share": 0.1365,
+  "n_clusters": 11,
+  "friendship_note": "friendships는 v1 군집(형성 시점 유사도)으로 생성됨 — 세그먼트 재계산과 무관하게 동결"
+}

@@ -57,7 +57,7 @@ print(df.dtypes)
 | 테이블 | 내용 |
 |---|---|
 | `metrics_monthly` | 유저×월: 소득 3개월 평균, 필수지출, 여윳돈, 소비율, 저축률, 투자율, 비상금 개월수, 예산 사용률 + **계산 스냅샷**(분자·분모·구성 거래 수) |
-| `stats` | 유저×월: 행동 스탯 3종(소비 안정도·저축 지속력·투자 실행력, 0~100 코호트 백분위), XP, 레벨 |
+| `stats` | 유저×월: 행동 스탯 3종(소비 안정도=`defense_score` — **소비 방어**: 소비를 급격히 늘리지 않는 관리 안정성·저축 지속력·투자 실행력, 0~100 코호트 백분위), XP, 레벨 |
 | `stats_history` | 일별 스탯 이력 (추세 그래프용) |
 | `level_rules` | 레벨별 필요 XP 곡선 |
 | `balance_monthly` | 월별 순자산 변화 누적 (절대 잔액 아님 — LIMITATIONS 참조) |
@@ -67,12 +67,13 @@ print(df.dtypes)
 
 | 테이블 | 내용 |
 |---|---|
-| `features` | 군집용 행동 피처 벡터 + `cluster_id` |
-| `cluster_profiles` | 군집 10개: 크기(138~332명), 평균 스탯, 자동 생성 특성 라벨 |
+| `features` | 군집용 행동 피처 벡터 + `cluster_id`. `subscription_count` 컬럼은 남아있지만 군집 계산 입력에서는 제외됩니다(오염 진단은 docs/METHODOLOGY.md §7 참고) |
+| `cluster_profiles` | 군집 11개: 크기(113~273명), 평균 스탯, 자동 생성 특성 라벨. `pipeline/08_segment.py`가 계산(세부 경위는 docs/METHODOLOGY.md §7, docs/LIMITATIONS.md #15 참고) |
 | `friendships` | 친구 그래프 (14,020엣지, 평균 차수 14) |
 | `friend_group_stats` | 유저별 친구 그룹 집계: 스탯 평균, 상품 사용률(실명) — **k≥10 미달 시 잠금**. `scored_friend_count`는 평균에 실제 기여한 친구 수(여윳돈≤0이라 스탯이 미정의인 친구는 제외되므로 `friend_count`보다 작을 수 있음) |
 | `feed_events` | 금액 없는 행동 피드 (완료 여부 + 스탯 변화량) |
 | `streaks` | 연속 기록 3유형: 개인 일일 / 저축 개월 / 친구 페어 |
+| `segment_v2_meta.json` | 유사그룹 세그먼트 v2의 방법·제외 피처·검증 수치(실루엣·ARI·최대 군집 비중) 메모 (parquet 아님, `l3/` 내 단일 JSON) |
 | `app_sessions` / `sync_events` | 앱 세션·마이데이터 동기화 로그 (가입일 이후) |
 
 ### 목표·퀘스트·보상

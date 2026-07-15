@@ -5,9 +5,13 @@
 ```
 01 코호트 추출 ─► 02 분위수 추출 ─┐
 03 시세 수집 ────────────────────┤
-04 상품 큐레이션 ─────────────────┼─► 05 유저 생성(L1+L2) ─► 06 파생 계산(L3) ─► 07 검증
+04 상품 큐레이션 ─────────────────┼─► 05 유저 생성(L1+L2) ─► 06 파생 계산(L3) ─► 08 세그먼트 v2 ─► 07 검증
    템플릿 작성(inputs/templates) ─┘
 ```
+
+실행 순서는 05 → 06 → 08 → 07입니다(파일 번호가 아니라 의존관계 순서 — `08_segment.py`는
+`06_derive_l3.py`가 만든 `features.parquet`을 후처리하고, `07_validate.py`는 그 결과까지
+포함해 검증합니다).
 
 ## 0. 원천 데이터
 
@@ -86,12 +90,32 @@ PERSONA_LIMIT=20 python3 pipeline/05_generate.py   # 소규모 시험
 
 - **재무 지표** (`metrics_monthly`): 여윳돈(3개월 소득 평균 − 필수지출), 소비율·저축률·투자율, 비상금 개월수, 예산 사용률 — 분자·분모·구성 거래 수 스냅샷 포함(감사 가능)
 - **행동 스탯** (`stats`, `stats_history`): 지표의 코호트 백분위 기반 0~100 점수 3종 + XP/레벨, 일별 이력
-- **유사그룹** (`features`, `cluster_profiles`): 행동 피처 k-means 군집(시드 고정) + 군집 특성 라벨 자동 생성
+- **유사그룹** (`features`, `cluster_profiles`): 행동 피처 k-means 군집(시드 고정) + 군집 특성 라벨 자동 생성. 여기서 만들어지는 군집은 친구 그래프(아래 소셜)가 소비하는 "형성 시점" 배정이며, 화면에 노출되는 최종 세그먼트는 `08_segment.py`가 별도로 계산한다(아래 §7 참고)
 - **소셜** (`friendships`, `friend_group_stats`, `feed_events`, `streaks`, `app_sessions`, `sync_events`): 스몰월드 친구 그래프, 친구 그룹 집계(**k≥10 익명성 게이트** — 미달 그룹은 상품 통계 잠금), 금액 없는 행동 피드
 - **목표/퀘스트** (`active_goals`, `goal_history`, `raid_log`, `quest_log`, `point_ledger` 등): 템플릿 기반 목표 이력(달성 이력 포함), 진행률은 원장 실측값에서 재구성
 - 총 **31개 테이블** — 전체 스키마는 docs/DATA_DICTIONARY.md
 
-## 7. 검증 — `07_validate.py`
+## 7. 유사그룹 세그먼트 v2 — `08_segment.py`
+
+`06_derive_l3.py`가 만드는 초기 유사그룹 군집(13피처 z-score k-means)은 `subscription_count`
+({1,2} 이진값)를 그대로 피처에 포함시켜, 이 하나의 이진 플래그로 일부 군집이 갈라지는 오염이
+있었습니다. `08_segment.py`는 이 피처를 제외한 12피처로 재군집해 `features.cluster_id`와
+`cluster_profiles`만 후처리로 교체합니다 — 다른 L3 테이블·번들은 전혀 건드리지 않습니다.
+
+- **방법**: `subscription_count` 제외 12피처 z-score 정규화 → KMeans(k=12, 시드 고정) → 최소
+  크기 병합(군집당 100명 이상) → `06_derive_l3.py`의 라벨 사전을 그대로 재사용해 군집명 자동
+  생성
+- **왜 `06_derive_l3.py`를 직접 고치지 않는가**: 친구 그래프(`friendships`)가 초기 군집(형성
+  시점 유사도)을 그대로 소비해 하류 산출물이 이미 고정돼 있기 때문입니다. 세그먼트를 다시
+  계산해도 소셜 그래프는 재구성되지 않습니다 — 의도된 설계(docs/LIMITATIONS.md #16 참고).
+- 오염 진단·기각한 대안(밀도 기반 군집, 텍스트 임베딩)까지 포함한 채택 근거는
+  docs/METHODOLOGY.md §7 참고
+
+```bash
+python3 pipeline/08_segment.py   # → data/l3/features.parquet, cluster_profiles.parquet, segment_v2_meta.json 갱신
+```
+
+## 8. 검증 — `07_validate.py`
 
 7종 검증을 실행하고 `validation/`에 리포트를 남깁니다.
 
