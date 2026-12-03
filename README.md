@@ -1,6 +1,10 @@
 # finmate-data
 
-**한국 청년(20대~30대 초반) 2,000명 규모의 가상 금융 생활 데이터셋** — 마이데이터 API 응답 형식의 계좌·카드·투자 데이터와, 소비/저축/투자 행동 지표까지 3개 층으로 제공하는 완전 합성(fully synthetic) 데이터셋입니다.
+> 하나금융그룹 × 금융감독원 2026 청년 금융인재 결선 · FinMate 20대 2,000명 금융 합성 데이터셋
+
+[FinMate App (React)](https://github.com/gaga-studio/finmate-app) · [FinMate API (Spring Boot)](https://github.com/gaga-studio/finmate-api) · [포트폴리오 상세](https://sjh9714.vercel.app/projects/finmate)
+
+**한국 청년(20대~30대 초반) 2,000명 규모의 가상 금융 생활 데이터셋**입니다. 마이데이터 API 응답 형식의 계좌 · 카드 · 투자 데이터와 소비/저축/투자 행동 지표까지 3개 층으로 제공하는 완전 합성(fully synthetic) 데이터셋입니다.
 
 핀테크 프로토타입, 금융 서비스 UX 연구, 추천/분석 파이프라인 개발처럼 **실데이터를 쓸 수 없는 단계**에서 현실적인 대체재로 쓸 수 있도록 설계했습니다. 모든 수치는 공개 통계와 공개 합성데이터의 분포에서 유도되며, 실존 인물의 정보는 포함하지 않습니다.
 
@@ -10,7 +14,7 @@
 - **마이데이터 API 형식**: 각 가상 유저는 은행/카드/금융투자/전자금융 등 15종 API 응답 JSON 번들로 직렬화되어, 실제 마이데이터 연동을 가정한 개발에 바로 사용할 수 있습니다.
 - **실명 상품·실측 시세**: 예·적금은 실제 은행 수신상품 카탈로그(금리 포함) 35종, 투자 종목은 실제 27종(국내외 주식·ETF·암호화폐)과 Yahoo Finance 실측 종가를 사용합니다.
 - **3층 구조**: 원장(거래) → API 응답 → 파생 지표(월별 재무 지표, 행동 스탯, 유사그룹 군집, 소셜 그래프, 목표/퀘스트 이력 등 31개 테이블)가 전부 원장에서 **계산**되어 상호 정합합니다.
-- **완전 재현 가능**: 단일 시드(SEED=20260713) 기반 결정적 생성 — 같은 입력이면 바이트 단위로 동일한 출력이 나옵니다.
+- **완전 재현 가능**: 단일 시드(`SEED=20260713`) 기반 결정적 생성으로 같은 입력이면 바이트 단위로 동일한 출력이 나옵니다.
 - **추적 가능한 근거 체인**: 모든 거래에 생성 규칙 태그(`rule_id`)가 붙어 있어, 화면의 숫자 하나를 분위수 파일과 명시된 가정까지 역추적할 수 있습니다.
 
 ## 데이터 훑어보기
@@ -55,27 +59,26 @@ python3 -c "import pandas as pd; print(pd.read_parquet('data/l3/metrics_monthly.
 전체 2,000명 번들(~940MB)은 저장소에 포함하지 않습니다. 두 가지 방법으로 얻을 수 있습니다:
 
 ```bash
-# 방법 1 — 직접 재생성 (결정적: 공개된 출력과 바이트 단위 동일, 약 1분)
+# 방법 1: 직접 재생성 (결정적: 공개된 출력과 바이트 단위 동일, 약 1분)
 pip install pandas pyarrow scipy scikit-learn
 python3 pipeline/05_generate.py      # L1+L2: 번들 2,000개
 python3 pipeline/06_derive_l3.py     # L3: 파생 테이블 31종
 python3 pipeline/08_segment.py       # 유사그룹 세그먼트 v2 (features.cluster_id 재계산)
 python3 pipeline/07_validate.py      # 검증 리포트
 
-# 방법 2 — Release 아카이브 다운로드 (Releases 탭)
+# 방법 2: Release 아카이브 다운로드 (Releases 탭)
 ```
 
 ## 파이프라인 개요
 
-```
-[원천]                         [정제/입력]                  [생성]              [세그먼트]      [검증]
-AI-Hub 금융 합성데이터  ──►  01 코호트 추출(20대/30대)
-  (카드, 월 300만 명)          + 물가 보정(2018→2026)
-                        ──►  02 분위수 추출(97컬럼×2코호트)──┐
-Yahoo Finance           ──►  03 실측 종가 수집(28종)     ────┤
-은행 수신상품 카탈로그    ──►  04 상품 큐레이션(35종)      ────┼──► 05 유저 생성 ──► 06 파생 계산 ──► 08 세그먼트 v2 ──► 07 검증
-통계청 공개 통계         ──►  아키타입 소득·행태 파라미터  ────┤    (L1+L2)         (L3 31테이블)     (유사그룹 재군집)   (7종 리포트)
-설계 템플릿              ──►  목표/퀘스트/퀴즈 JSON       ────┘
+```mermaid
+flowchart LR
+  S1["AI-Hub 금융 합성데이터<br/>01 코호트 추출 · 02 분위수 (97컬럼)"] --> Gen["05 유저 생성<br/>L1 원장 + L2 API 번들 2,000개"]
+  S2["Yahoo Finance 종가 (28종)<br/>03 시세 수집"] --> Gen
+  S3["은행 수신상품 (35종) · 통계청 통계<br/>04 큐레이션 · 아키타입 · 템플릿"] --> Gen
+  Gen --> L3["06 파생 계산<br/>L3 파생 테이블 31종 (Parquet)"]
+  L3 --> Seg["08 세그먼트 v2<br/>유사그룹 재군집"]
+  Seg --> Val["07 검증<br/>7종 정합성 · k-익명성 리포트"]
 ```
 
 각 단계의 상세와 근거는 [docs/PIPELINE.md](docs/PIPELINE.md), 통계적 방법론은 [docs/METHODOLOGY.md](docs/METHODOLOGY.md)를 참고하세요.
@@ -88,7 +91,7 @@ Yahoo Finance           ──►  03 실측 종가 수집(28종)     ───�
 | [docs/METHODOLOGY.md](docs/METHODOLOGY.md) | 분포 캘리브레이션·아키타입 설계·명시된 가정(★) 목록 |
 | [docs/DATA_DICTIONARY.md](docs/DATA_DICTIONARY.md) | 3개 층 전체 스키마 사전 (profile/ledger/API/L3 31테이블) |
 | [docs/COVERAGE.md](docs/COVERAGE.md) | 기능 커버리지 체크리스트(G1~G25)와 검증 방식 |
-| [docs/REPRODUCE.md](docs/REPRODUCE.md) | 시드·체크섬·명령어 — 처음부터 끝까지 재현 가이드 |
+| [docs/REPRODUCE.md](docs/REPRODUCE.md) | 시드 · 체크섬 · 명령어 기반 처음부터 끝까지 재현 가이드 |
 | [docs/LIMITATIONS.md](docs/LIMITATIONS.md) | 알려진 한계와 사용 시 주의점 |
 
 ## 데이터 출처와 라이선스
